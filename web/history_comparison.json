@@ -1,0 +1,149 @@
+{
+  "comparison_range": {
+    "requested_limit": 5,
+    "runs_compared": 5,
+    "oldest_run_id": "20260606_131131_712663",
+    "latest_run_id": "20260606_131132_066477"
+  },
+  "run_metrics": [
+    {
+      "run_id": "20260606_131131_712663",
+      "generated_at": "2026-06-06T13:11:31.712663+00:00",
+      "mode": "mock",
+      "input_items": 6,
+      "processed_signals": 6,
+      "high_priority_signals": 3,
+      "fallback_used": false
+    },
+    {
+      "run_id": "20260606_131131_772473",
+      "generated_at": "2026-06-06T13:11:31.772473+00:00",
+      "mode": "mock",
+      "input_items": 6,
+      "processed_signals": 6,
+      "high_priority_signals": 3,
+      "fallback_used": false
+    },
+    {
+      "run_id": "20260606_131131_841226",
+      "generated_at": "2026-06-06T13:11:31.841226+00:00",
+      "mode": "mock",
+      "input_items": 6,
+      "processed_signals": 6,
+      "high_priority_signals": 3,
+      "fallback_used": false
+    },
+    {
+      "run_id": "20260606_131131_940061",
+      "generated_at": "2026-06-06T13:11:31.940061+00:00",
+      "mode": "mock",
+      "input_items": 6,
+      "processed_signals": 6,
+      "high_priority_signals": 3,
+      "fallback_used": false
+    },
+    {
+      "run_id": "20260606_131132_066477",
+      "generated_at": "2026-06-06T13:11:32.066477+00:00",
+      "mode": "mock",
+      "input_items": 6,
+      "processed_signals": 6,
+      "high_priority_signals": 3,
+      "fallback_used": false
+    }
+  ],
+  "changes": {
+    "input_items": 0,
+    "processed_signals": 0,
+    "high_priority_signals": 0,
+    "fallback_count": 0,
+    "high_priority_direction": "stable"
+  },
+  "frequent_categories": [
+    {
+      "category": "market_signal",
+      "count": 10
+    },
+    {
+      "category": "competitor_move",
+      "count": 5
+    },
+    {
+      "category": "product_update",
+      "count": 5
+    },
+    {
+      "category": "technology_trend",
+      "count": 5
+    }
+  ],
+  "repeated_keywords": [
+    {
+      "keyword": "agent",
+      "count": 10
+    },
+    {
+      "keyword": "github",
+      "count": 5
+    },
+    {
+      "keyword": "copilot",
+      "count": 5
+    },
+    {
+      "keyword": "pull",
+      "count": 5
+    },
+    {
+      "keyword": "request",
+      "count": 5
+    },
+    {
+      "keyword": "automation",
+      "count": 5
+    },
+    {
+      "keyword": "shift",
+      "count": 5
+    },
+    {
+      "keyword": "pricing",
+      "count": 5
+    }
+  ],
+  "new_high_priority_signals": [],
+  "high_priority_series": [
+    {
+      "run_id": "20260606_131131_712663",
+      "generated_at": "2026-06-06T13:11:31.712663+00:00",
+      "value": 3
+    },
+    {
+      "run_id": "20260606_131131_772473",
+      "generated_at": "2026-06-06T13:11:31.772473+00:00",
+      "value": 3
+    },
+    {
+      "run_id": "20260606_131131_841226",
+      "generated_at": "2026-06-06T13:11:31.841226+00:00",
+      "value": 3
+    },
+    {
+      "run_id": "20260606_131131_940061",
+      "generated_at": "2026-06-06T13:11:31.940061+00:00",
+      "value": 3
+    },
+    {
+      "run_id": "20260606_131132_066477",
+      "generated_at": "2026-06-06T13:11:32.066477+00:00",
+      "value": 3
+    }
+  ],
+  "pm_interpretation": "High-priority signal volume is stable. PMs should focus on repeated market_signal themes and validate whether 'agent' remains strategically important.",
+  "recommended_actions": [
+    "Review repeated categories and decide whether the monitoring topic should be narrowed.",
+    "Compare repeated keywords with current product roadmap assumptions.",
+    "Create a focused watchlist for `market_signal` signals.",
+    "Track whether `agent` continues to appear in future runs."
+  ]
+}

@@ -1,0 +1,123 @@
+[
+  {
+    "raw_id": "raw_001",
+    "source_id": "src_openai_blog",
+    "source_name": "OpenAI Blog",
+    "source_type": "rss",
+    "source_url": "https://openai.com/blog/rss.xml",
+    "title": "Mock: OpenAI releases a coding agent workspace",
+    "url": "https://example.com/openai-coding-agent-workspace",
+    "published_at": "2026-06-03T08:00:00Z",
+    "fetched_at": "2026-06-03T10:00:00+08:00",
+    "raw_content": "OpenAI introduced a coding agent workspace that can inspect repositories, suggest changes, and generate implementation plans for larger coding tasks.",
+    "raw_excerpt": "OpenAI introduced a coding agent workspace for repository-level coding tasks.",
+    "author": null,
+    "language": "en",
+    "tags": ["AI tools", "AI product updates"],
+    "metadata": {
+      "mock": true,
+      "fetch_method": "mock_seed"
+    }
+  },
+  {
+    "raw_id": "raw_002",
+    "source_id": "src_github_blog",
+    "source_name": "GitHub Blog",
+    "source_type": "rss",
+    "source_url": "https://github.blog/feed/",
+    "title": "Mock: GitHub Copilot expands pull request automation",
+    "url": "https://example.com/github-copilot-pr-automation",
+    "published_at": "2026-06-03T07:30:00Z",
+    "fetched_at": "2026-06-03T10:00:00+08:00",
+    "raw_content": "GitHub Copilot added mock pull request automation features including code review suggestions, test recommendations, and change summaries.",
+    "raw_excerpt": "GitHub Copilot expands from coding suggestions into pull request workflow automation.",
+    "author": null,
+    "language": "en",
+    "tags": ["AI coding tools", "developer workflow"],
+    "metadata": {
+      "mock": true,
+      "fetch_method": "mock_seed"
+    }
+  },
+  {
+    "raw_id": "raw_003",
+    "source_id": "src_cursor_changelog",
+    "source_name": "Cursor Changelog",
+    "source_type": "web",
+    "source_url": "https://example.com/cursor-changelog",
+    "title": "Mock: Cursor improves multi-file agent editing",
+    "url": "https://example.com/cursor-multifile-agent-editing",
+    "published_at": "2026-06-02T16:00:00Z",
+    "fetched_at": "2026-06-03T10:00:00+08:00",
+    "raw_content": "Cursor improved mock multi-file agent editing, allowing users to request coordinated changes across related files with clearer diff previews.",
+    "raw_excerpt": "Cursor improves multi-file agent editing with better diff previews.",
+    "author": null,
+    "language": "en",
+    "tags": ["AI IDE", "agentic coding"],
+    "metadata": {
+      "mock": true,
+      "fetch_method": "mock_seed"
+    }
+  },
+  {
+    "raw_id": "raw_004",
+    "source_id": "src_google_ai_blog",
+    "source_name": "Google AI Blog",
+    "source_type": "rss",
+    "source_url": "https://blog.google/technology/ai/rss/",
+    "title": "Mock: Google introduces lightweight code model for local developer tools",
+    "url": "https://example.com/google-lightweight-code-model",
+    "published_at": "2026-06-02T14:00:00Z",
+    "fetched_at": "2026-06-03T10:00:00+08:00",
+    "raw_content": "Google introduced a mock lightweight code model designed for low-latency developer tooling and local prototyping workflows.",
+    "raw_excerpt": "Google introduces a lightweight code model for local developer tooling.",
+    "author": null,
+    "language": "en",
+    "tags": ["AI models", "developer tools"],
+    "metadata": {
+      "mock": true,
+      "fetch_method": "mock_seed"
+    }
+  },
+  {
+    "raw_id": "raw_005",
+    "source_id": "src_producthunt",
+    "source_name": "Product Hunt",
+    "source_type": "web",
+    "source_url": "https://example.com/producthunt-ai-tools",
+    "title": "Mock: New AI coding assistant targets non-technical founders",
+    "url": "https://example.com/ai-coding-assistant-founders",
+    "published_at": "2026-06-03T06:20:00Z",
+    "fetched_at": "2026-06-03T10:00:00+08:00",
+    "raw_content": "A new mock AI coding assistant positions itself for non-technical founders, emphasizing app scaffolding, plain-language editing, and deployment guidance.",
+    "raw_excerpt": "A new AI coding assistant targets non-technical founders with app scaffolding.",
+    "author": null,
+    "language": "en",
+    "tags": ["user_need", "AI tools"],
+    "metadata": {
+      "mock": true,
+      "fetch_method": "mock_seed"
+    }
+  },
+  {
+    "raw_id": "raw_006",
+    "source_id": "src_saas_weekly",
+    "source_name": "SaaS Weekly",
+    "source_type": "rss",
+    "source_url": "https://example.com/saas-weekly-feed",
+    "title": "Mock: AI developer tools shift pricing toward usage-based plans",
+    "url": "https://example.com/ai-dev-tools-usage-pricing",
+    "published_at": "2026-06-02T12:00:00Z",
+    "fetched_at": "2026-06-03T10:00:00+08:00",
+    "raw_content": "Several mock AI developer tool vendors are testing usage-based plans tied to agent runs, context size, and premium model access.",
+    "raw_excerpt": "AI developer tools test usage-based pricing tied to agent runs and model access.",
+    "author": null,
+    "language": "en",
+    "tags": ["pricing", "market_signal"],
+    "metadata": {
+      "mock": true,
+      "fetch_method": "mock_seed"
+    }
+  }
+]
+

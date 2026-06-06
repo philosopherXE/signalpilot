@@ -1,0 +1,207 @@
+[
+  {
+    "signal_id": "sig_001",
+    "item_id": "item_001",
+    "title": "OpenAI releases a coding agent workspace",
+    "url": "https://example.com/openai-coding-agent-workspace",
+    "source": {
+      "source_id": "src_openai_blog",
+      "name": "OpenAI Blog",
+      "type": "rss"
+    },
+    "category": "product_update",
+    "priority": "high",
+    "scores": {
+      "relevance": 10,
+      "importance": 9,
+      "novelty": 8,
+      "actionability": 9,
+      "total": 36
+    },
+    "summary": "OpenAI is moving coding agents from single-turn assistance toward repository-level workspaces.",
+    "key_points": [
+      "The workspace focuses on repository inspection and implementation planning.",
+      "This strengthens the trend of AI tools becoming task agents instead of chat assistants."
+    ],
+    "why_it_matters": "Product managers should watch whether developer tools shift from assistant features to workflow ownership.",
+    "user_impact": "Developer users may expect AI tools to understand project context and complete larger coding tasks.",
+    "suggested_follow_up": "Compare this workflow with Cursor, GitHub Copilot, and other agentic IDE experiences.",
+    "trend_tags": ["agentic_coding", "developer_workflow", "AI IDE"],
+    "processed_at": "2026-06-03T10:10:00+08:00",
+    "processor": {
+      "mode": "mock",
+      "model": "mock-signalpilot-v1"
+    }
+  },
+  {
+    "signal_id": "sig_002",
+    "item_id": "item_002",
+    "title": "GitHub Copilot expands pull request automation",
+    "url": "https://example.com/github-copilot-pr-automation",
+    "source": {
+      "source_id": "src_github_blog",
+      "name": "GitHub Blog",
+      "type": "rss"
+    },
+    "category": "competitor_move",
+    "priority": "high",
+    "scores": {
+      "relevance": 9,
+      "importance": 9,
+      "novelty": 7,
+      "actionability": 8,
+      "total": 33
+    },
+    "summary": "GitHub Copilot is extending into pull request review and release workflow support.",
+    "key_points": [
+      "The mock update covers code review suggestions, tests, and change summaries.",
+      "Copilot's advantage is integration with an existing developer collaboration platform."
+    ],
+    "why_it_matters": "This may raise the baseline expectation for AI coding products to cover the full development lifecycle.",
+    "user_impact": "Engineering teams may want fewer tool switches between coding, review, and merge workflows.",
+    "suggested_follow_up": "Map which parts of the development lifecycle each AI coding product currently owns.",
+    "trend_tags": ["agentic_coding", "pull_request", "workflow_automation"],
+    "processed_at": "2026-06-03T10:10:00+08:00",
+    "processor": {
+      "mode": "mock",
+      "model": "mock-signalpilot-v1"
+    }
+  },
+  {
+    "signal_id": "sig_003",
+    "item_id": "item_003",
+    "title": "Cursor improves multi-file agent editing",
+    "url": "https://example.com/cursor-multifile-agent-editing",
+    "source": {
+      "source_id": "src_cursor_changelog",
+      "name": "Cursor Changelog",
+      "type": "web"
+    },
+    "category": "product_update",
+    "priority": "high",
+    "scores": {
+      "relevance": 10,
+      "importance": 8,
+      "novelty": 7,
+      "actionability": 8,
+      "total": 33
+    },
+    "summary": "Cursor is improving the agent editing experience for coordinated changes across multiple files.",
+    "key_points": [
+      "Multi-file editing is becoming a core AI IDE capability.",
+      "Clearer diff previews may reduce user trust barriers for agent-generated changes."
+    ],
+    "why_it_matters": "Trust and controllability are likely to become key differentiators in AI coding tools.",
+    "user_impact": "Developers may adopt agent editing more often if they can preview and control broad code changes.",
+    "suggested_follow_up": "Evaluate how diff preview design affects user confidence and acceptance rate.",
+    "trend_tags": ["agentic_coding", "trust", "multi_file_editing"],
+    "processed_at": "2026-06-03T10:10:00+08:00",
+    "processor": {
+      "mode": "mock",
+      "model": "mock-signalpilot-v1"
+    }
+  },
+  {
+    "signal_id": "sig_004",
+    "item_id": "item_004",
+    "title": "Google introduces lightweight code model for local developer tools",
+    "url": "https://example.com/google-lightweight-code-model",
+    "source": {
+      "source_id": "src_google_ai_blog",
+      "name": "Google AI Blog",
+      "type": "rss"
+    },
+    "category": "technology_trend",
+    "priority": "medium",
+    "scores": {
+      "relevance": 8,
+      "importance": 7,
+      "novelty": 8,
+      "actionability": 6,
+      "total": 29
+    },
+    "summary": "Lightweight code models may make low-latency and local AI developer workflows more practical.",
+    "key_points": [
+      "The mock model is positioned for local prototyping and faster feedback.",
+      "Latency and cost may become stronger product differentiators."
+    ],
+    "why_it_matters": "AI coding products may need different model tiers for quick edits, deep reasoning, and privacy-sensitive workflows.",
+    "user_impact": "Developers may expect faster responses for routine coding tasks without sacrificing privacy.",
+    "suggested_follow_up": "Track whether AI coding tools expose model routing or local-first modes to users.",
+    "trend_tags": ["local_models", "latency", "developer_experience"],
+    "processed_at": "2026-06-03T10:10:00+08:00",
+    "processor": {
+      "mode": "mock",
+      "model": "mock-signalpilot-v1"
+    }
+  },
+  {
+    "signal_id": "sig_005",
+    "item_id": "item_005",
+    "title": "New AI coding assistant targets non-technical founders",
+    "url": "https://example.com/ai-coding-assistant-founders",
+    "source": {
+      "source_id": "src_producthunt",
+      "name": "Product Hunt",
+      "type": "web"
+    },
+    "category": "user_need",
+    "priority": "medium",
+    "scores": {
+      "relevance": 8,
+      "importance": 7,
+      "novelty": 6,
+      "actionability": 8,
+      "total": 29
+    },
+    "summary": "AI coding tools are expanding from professional developers to non-technical builders.",
+    "key_points": [
+      "The mock product emphasizes plain-language editing and app scaffolding.",
+      "The target user is a founder who wants to prototype without a full engineering team."
+    ],
+    "why_it_matters": "The AI coding market may split between expert developer workflows and beginner-friendly creation workflows.",
+    "user_impact": "Non-technical users may expect AI tools to explain trade-offs and deployment steps, not only write code.",
+    "suggested_follow_up": "Interview beginner builders to identify where coding agents fail during deployment and iteration.",
+    "trend_tags": ["non_technical_users", "app_scaffolding", "market_expansion"],
+    "processed_at": "2026-06-03T10:10:00+08:00",
+    "processor": {
+      "mode": "mock",
+      "model": "mock-signalpilot-v1"
+    }
+  },
+  {
+    "signal_id": "sig_006",
+    "item_id": "item_006",
+    "title": "AI developer tools shift pricing toward usage-based plans",
+    "url": "https://example.com/ai-dev-tools-usage-pricing",
+    "source": {
+      "source_id": "src_saas_weekly",
+      "name": "SaaS Weekly",
+      "type": "rss"
+    },
+    "category": "market_signal",
+    "priority": "medium",
+    "scores": {
+      "relevance": 7,
+      "importance": 8,
+      "novelty": 6,
+      "actionability": 7,
+      "total": 28
+    },
+    "summary": "AI developer tools are testing usage-based pricing around agent runs, context size, and premium models.",
+    "key_points": [
+      "Pricing is moving beyond seat-based SaaS plans.",
+      "Agent runs and context size may become user-visible value metrics."
+    ],
+    "why_it_matters": "Pricing design can shape product adoption, usage depth, and user trust in AI automation.",
+    "user_impact": "Users may need clearer cost controls before relying on agents for large tasks.",
+    "suggested_follow_up": "Create a pricing comparison matrix across major AI coding tools.",
+    "trend_tags": ["pricing", "agent_runs", "market_signal"],
+    "processed_at": "2026-06-03T10:10:00+08:00",
+    "processor": {
+      "mode": "mock",
+      "model": "mock-signalpilot-v1"
+    }
+  }
+]
+

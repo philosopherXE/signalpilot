@@ -1,0 +1,415 @@
+{
+  "requested_mode": "live",
+  "actual_mode": "live",
+  "generated_from_fallback": false,
+  "formal_diagnosis_success": true,
+  "preset_id": "community_exploration",
+  "preset_name": "社区趋势探索",
+  "filtering_rules": {
+    "include_keywords": [
+      "agent",
+      "AI",
+      "coding",
+      "developer",
+      "workflow",
+      "IDE",
+      "tools",
+      "open source",
+      "productivity",
+      "automation",
+      "evaluation",
+      "local model",
+      "feedback",
+      "MCP",
+      "LLM",
+      "security"
+    ],
+    "exclude_keywords": [
+      "sponsored",
+      "coupon",
+      "giveaway",
+      "招聘",
+      "广告",
+      "sale",
+      "discount"
+    ],
+    "require_keyword_match": false,
+    "enabled_source_types": [
+      "rss",
+      "hacker_news",
+      "devto",
+      "web"
+    ],
+    "enabled_categories": [
+      "AI product updates",
+      "AI research",
+      "developer workflow",
+      "developer community",
+      "ai-tools",
+      "developer-tools",
+      "product",
+      "pricing",
+      "market_signal",
+      "user_need",
+      "AI IDE",
+      "AI models",
+      "AI tools"
+    ],
+    "min_source_credibility": 0.5,
+    "max_items_before_ai": 30,
+    "source_weighting": {
+      "rss": 0.85,
+      "hacker_news": 1.15,
+      "devto": 1.1,
+      "web": 0.9
+    }
+  },
+  "source_run_summary": {
+    "enabled_sources": [
+      "rss",
+      "hacker_news",
+      "devto"
+    ],
+    "successful_sources": [
+      "rss",
+      "hacker_news",
+      "devto"
+    ],
+    "failed_sources": [],
+    "source_counts": {
+      "rss": 30,
+      "hacker_news": 10,
+      "devto": 10
+    },
+    "warnings": []
+  },
+  "warnings": [],
+  "pipeline_counts": {
+    "raw_items": 50,
+    "normalized_items": 50,
+    "deduped_items": 50,
+    "filtering_before": 50,
+    "filtering_after": 30,
+    "filtered_out": 20
+  },
+  "dedup_summary": {
+    "duplicate_url_removed": 0,
+    "duplicate_title_removed": 0,
+    "raw_items_before_dedup": 50,
+    "raw_items_after_dedup": 50,
+    "duplicate_items_removed": 0
+  },
+  "filtering_summary": {
+    "items_before_filter": 50,
+    "items_after_filter": 30,
+    "filtered_out": 20,
+    "filtered_by_source_type": 0,
+    "filtered_by_category": 0,
+    "filtered_by_credibility": 0,
+    "filtered_by_exclude_keywords": 0,
+    "filtered_by_missing_include_keywords": 0,
+    "truncated_by_max_items": 20,
+    "include_keywords": [
+      "agent",
+      "AI",
+      "coding",
+      "developer",
+      "workflow",
+      "IDE",
+      "tools",
+      "open source",
+      "productivity",
+      "automation",
+      "evaluation",
+      "local model",
+      "feedback",
+      "MCP",
+      "LLM",
+      "security"
+    ],
+    "exclude_keywords": [
+      "sponsored",
+      "coupon",
+      "giveaway",
+      "招聘",
+      "广告",
+      "sale",
+      "discount"
+    ],
+    "require_keyword_match": false,
+    "enabled_source_types": [
+      "rss",
+      "hacker_news",
+      "devto",
+      "web"
+    ],
+    "enabled_categories": [
+      "ai product updates",
+      "ai research",
+      "developer workflow",
+      "developer community",
+      "ai-tools",
+      "developer-tools",
+      "product",
+      "pricing",
+      "market_signal",
+      "user_need",
+      "ai ide",
+      "ai models",
+      "ai tools"
+    ],
+    "min_source_credibility": 0.5,
+    "max_items_before_ai": 30,
+    "source_weighting": {
+      "rss": 0.85,
+      "hacker_news": 1.15,
+      "devto": 1.1,
+      "web": 0.9
+    },
+    "source_counts_before_filter": {
+      "rss": 30,
+      "hacker_news": 10,
+      "devto": 10
+    },
+    "source_counts_after_filter": {
+      "hacker_news": 10,
+      "devto": 10,
+      "rss": 10
+    },
+    "source_name_counts_before_filter": {
+      "OpenAI Blog": 10,
+      "Google AI Blog": 10,
+      "GitHub Blog AI": 10,
+      "Hacker News": 10,
+      "Dev.to": 10
+    },
+    "source_name_counts_after_filter": {
+      "Hacker News": 10,
+      "Dev.to": 10,
+      "GitHub Blog AI": 9,
+      "OpenAI Blog": 1
+    },
+    "preset": {
+      "preset_id": "community_exploration",
+      "preset_name": "社区趋势探索",
+      "preset_description": "用于观察 Hacker News / Dev.to 中与开发者工具、AI 工作流、开源生态、产品反馈相关的社区弱信号。",
+      "recommended_use_case": "当用户想发现社区讨论、早期趋势、开发者反馈，而不是只看高可信官方信号时使用；适合作为正式日报的补充视角。"
+    }
+  },
+  "source_type_diagnostics": {
+    "devto": {
+      "source_type": "devto",
+      "raw_count": 10,
+      "normalized_count": 10,
+      "deduped_count": 10,
+      "filtering_before_count": 10,
+      "kept_count": 10,
+      "filtered_count": 0,
+      "retention_rate": 1.0,
+      "filter_reason_counts": {},
+      "main_filter_reason": "",
+      "include_keyword_hit_count": 10,
+      "content_keyword_hit_count": 6,
+      "config_tag_only_keyword_hit_count": 4,
+      "include_keyword_hit_rate": 1.0,
+      "content_keyword_hit_rate": 0.6,
+      "config_tag_only_keyword_hit_rate": 0.4,
+      "exclude_keyword_hit_count": 0,
+      "category_distribution": {
+        "ai": 10,
+        "webdev": 10,
+        "programming": 1,
+        "productivity": 2,
+        "career": 3,
+        "developer community": 10,
+        "kubernetes": 1,
+        "gke": 1,
+        "googlecloud": 1,
+        "projectmanagement": 1,
+        "discuss": 1,
+        "architecture": 2,
+        "rag": 1,
+        "nlp": 1,
+        "aws": 1,
+        "security": 2,
+        "javascript": 1,
+        "react": 1,
+        "mcp": 2,
+        "agents": 1,
+        "automation": 2,
+        "tooling": 1
+      },
+      "credibility_distribution": {
+        "0.60-0.74": 10
+      },
+      "matched_keywords_top": {
+        "AI": 10,
+        "developer": 10,
+        "productivity": 2,
+        "agent": 2,
+        "security": 2,
+        "MCP": 2,
+        "automation": 2
+      },
+      "content_matched_keywords_top": {
+        "AI": 5,
+        "agent": 1,
+        "automation": 1
+      },
+      "relevance_score_distribution": {
+        "1.6-1.99": 8,
+        "1.3-1.59": 2
+      },
+      "average_relevance_score": 1.672,
+      "sample_filtered_titles": [],
+      "sample_kept_titles": [
+        "Why AI Agents Fail at Real Browser Automation",
+        "I Took the Keyboard Back From an Agent Mid-Task - Here's What the New PMP Can't Test",
+        "AI needs a brake pedal before the next model jump",
+        "What a true AI-native company feels like (3 months at n8n)",
+        "Inference Theft: Your AI Endpoint Is Someone Else's Free Model"
+      ]
+    },
+    "hacker_news": {
+      "source_type": "hacker_news",
+      "raw_count": 10,
+      "normalized_count": 10,
+      "deduped_count": 10,
+      "filtering_before_count": 10,
+      "kept_count": 10,
+      "filtered_count": 0,
+      "retention_rate": 1.0,
+      "filter_reason_counts": {},
+      "main_filter_reason": "",
+      "include_keyword_hit_count": 10,
+      "content_keyword_hit_count": 0,
+      "config_tag_only_keyword_hit_count": 10,
+      "include_keyword_hit_rate": 1.0,
+      "content_keyword_hit_rate": 0.0,
+      "config_tag_only_keyword_hit_rate": 1.0,
+      "exclude_keyword_hit_count": 0,
+      "category_distribution": {
+        "ai coding tools": 10,
+        "developer workflow": 10,
+        "startup signals": 10,
+        "developer community": 10
+      },
+      "credibility_distribution": {
+        "0.75-0.89": 10
+      },
+      "matched_keywords_top": {
+        "AI": 10,
+        "coding": 10,
+        "developer": 10,
+        "workflow": 10,
+        "tools": 10
+      },
+      "content_matched_keywords_top": {},
+      "relevance_score_distribution": {
+        "1.6-1.99": 10
+      },
+      "average_relevance_score": 1.794,
+      "sample_filtered_titles": [],
+      "sample_kept_titles": [
+        "Astronauts on ISS told to shelter as repairs under way to fix air leaks",
+        "New York just passed a one-year temporary ban on data centers",
+        "Technical Interviews Reject the Wrong Engineers",
+        "I tested every IP KVM in my Homelab",
+        "Tracing a powerful GNSS interference source over Europe"
+      ]
+    },
+    "rss": {
+      "source_type": "rss",
+      "raw_count": 30,
+      "normalized_count": 30,
+      "deduped_count": 30,
+      "filtering_before_count": 30,
+      "kept_count": 10,
+      "filtered_count": 20,
+      "retention_rate": 0.333,
+      "filter_reason_counts": {
+        "truncated_by_max_items": 20
+      },
+      "main_filter_reason": "truncated_by_max_items",
+      "include_keyword_hit_count": 30,
+      "content_keyword_hit_count": 19,
+      "config_tag_only_keyword_hit_count": 11,
+      "include_keyword_hit_rate": 1.0,
+      "content_keyword_hit_rate": 0.633,
+      "config_tag_only_keyword_hit_rate": 0.367,
+      "exclude_keyword_hit_count": 0,
+      "category_distribution": {
+        "ai tools": 20,
+        "ai product updates": 20,
+        "ai research": 10,
+        "ai coding tools": 10,
+        "developer workflow": 10
+      },
+      "credibility_distribution": {
+        "0.90-1.00": 30
+      },
+      "matched_keywords_top": {
+        "AI": 30,
+        "tools": 30,
+        "workflow": 12,
+        "agent": 10,
+        "coding": 10,
+        "developer": 10,
+        "security": 2,
+        "productivity": 1,
+        "IDE": 1,
+        "open source": 1
+      },
+      "content_matched_keywords_top": {
+        "AI": 12,
+        "agent": 5,
+        "workflow": 3,
+        "developer": 3,
+        "security": 2,
+        "coding": 1,
+        "productivity": 1,
+        "IDE": 1,
+        "open source": 1
+      },
+      "relevance_score_distribution": {
+        "1.3-1.59": 14,
+        "<1.3": 16
+      },
+      "average_relevance_score": 1.315,
+      "sample_filtered_titles": [
+        "Register now for OpenClaw: After Hours @ GitHub",
+        "Introducing new capabilities to GPT-Rosalind",
+        "A blueprint for democratic governance of frontier AI",
+        "Codex for every role, tool, and workflow",
+        "How Wasmer used Codex to build a Node.js runtime for the edge"
+      ],
+      "sample_kept_titles": [
+        "Take your local GitHub sessions anywhere",
+        "Dungeons & Desktops: Building a procedurally generated roguelike with GitHub Copilot CLI",
+        "Improving token efficiency in GitHub Agentic Workflows",
+        "Agent pull requests are everywhere. Here’s how to review them.",
+        "GitHub recognized as a Leader in the Gartner® Magic Quadrant™ for Enterprise AI Coding Agents for the third year in a row"
+      ]
+    }
+  },
+  "devto_diagnosis": {
+    "findings": [
+      "Dev.to fetched 10 items and kept 10 before AI analysis.",
+      "Configured Dev.to tags: ai, webdev; category: developer community; credibility: 0.74."
+    ]
+  },
+  "hacker_news_diagnosis": {
+    "findings": [
+      "Hacker News fetched 10 items and kept 10 before AI analysis.",
+      "Average relevance score is 1.794; content keyword hit rate is 0.0.",
+      "HN appears to be kept largely by configured source topics rather than actual story text, which explains low manual relevance.",
+      "Configured HN story_type: top; min_score: 20; limit: 10."
+    ]
+  },
+  "suggested_actions": [
+    "keep_current: Do not adjust source_weighting from this diagnostic alone.",
+    "community_supplement: Treat this as a community weak-signal view, not a replacement for the formal ai_coding_tools daily report.",
+    "hn_exploration: HN is often kept by configured topics rather than article text; consider an HN exploration preset instead of ranking changes.",
+    "product_ops_check: Dev.to may be more useful under product_ops or broad_watch than under ai_coding_tools."
+  ]
+}

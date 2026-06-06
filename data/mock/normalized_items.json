@@ -1,0 +1,135 @@
+[
+  {
+    "item_id": "item_001",
+    "raw_id": "raw_001",
+    "title": "OpenAI releases a coding agent workspace",
+    "url": "https://example.com/openai-coding-agent-workspace",
+    "source": {
+      "source_id": "src_openai_blog",
+      "name": "OpenAI Blog",
+      "type": "rss",
+      "url": "https://openai.com/blog/rss.xml"
+    },
+    "published_at": "2026-06-03T08:00:00Z",
+    "fetched_at": "2026-06-03T10:00:00+08:00",
+    "content": "OpenAI introduced a coding agent workspace that can inspect repositories, suggest changes, and generate implementation plans for larger coding tasks.",
+    "content_preview": "OpenAI introduced a coding agent workspace for repository-level coding tasks.",
+    "topic_tags": ["AI coding tools", "AI product updates"],
+    "keywords": ["coding agent", "workspace", "repository", "developer tools"],
+    "detected_language": "en",
+    "content_hash": "mock_hash_001",
+    "status": "ready",
+    "normalization_notes": ["Removed mock prefix from title."]
+  },
+  {
+    "item_id": "item_002",
+    "raw_id": "raw_002",
+    "title": "GitHub Copilot expands pull request automation",
+    "url": "https://example.com/github-copilot-pr-automation",
+    "source": {
+      "source_id": "src_github_blog",
+      "name": "GitHub Blog",
+      "type": "rss",
+      "url": "https://github.blog/feed/"
+    },
+    "published_at": "2026-06-03T07:30:00Z",
+    "fetched_at": "2026-06-03T10:00:00+08:00",
+    "content": "GitHub Copilot added mock pull request automation features including code review suggestions, test recommendations, and change summaries.",
+    "content_preview": "GitHub Copilot expands from coding suggestions into pull request workflow automation.",
+    "topic_tags": ["AI coding tools", "developer workflow"],
+    "keywords": ["Copilot", "pull request", "code review", "automation"],
+    "detected_language": "en",
+    "content_hash": "mock_hash_002",
+    "status": "ready",
+    "normalization_notes": ["Removed mock prefix from title."]
+  },
+  {
+    "item_id": "item_003",
+    "raw_id": "raw_003",
+    "title": "Cursor improves multi-file agent editing",
+    "url": "https://example.com/cursor-multifile-agent-editing",
+    "source": {
+      "source_id": "src_cursor_changelog",
+      "name": "Cursor Changelog",
+      "type": "web",
+      "url": "https://example.com/cursor-changelog"
+    },
+    "published_at": "2026-06-02T16:00:00Z",
+    "fetched_at": "2026-06-03T10:00:00+08:00",
+    "content": "Cursor improved mock multi-file agent editing, allowing users to request coordinated changes across related files with clearer diff previews.",
+    "content_preview": "Cursor improves multi-file agent editing with better diff previews.",
+    "topic_tags": ["AI IDE", "agentic coding"],
+    "keywords": ["Cursor", "multi-file editing", "diff preview", "agentic coding"],
+    "detected_language": "en",
+    "content_hash": "mock_hash_003",
+    "status": "ready",
+    "normalization_notes": ["Web source content kept as simple extracted text."]
+  },
+  {
+    "item_id": "item_004",
+    "raw_id": "raw_004",
+    "title": "Google introduces lightweight code model for local developer tools",
+    "url": "https://example.com/google-lightweight-code-model",
+    "source": {
+      "source_id": "src_google_ai_blog",
+      "name": "Google AI Blog",
+      "type": "rss",
+      "url": "https://blog.google/technology/ai/rss/"
+    },
+    "published_at": "2026-06-02T14:00:00Z",
+    "fetched_at": "2026-06-03T10:00:00+08:00",
+    "content": "Google introduced a mock lightweight code model designed for low-latency developer tooling and local prototyping workflows.",
+    "content_preview": "Google introduces a lightweight code model for local developer tooling.",
+    "topic_tags": ["AI models", "developer tools"],
+    "keywords": ["Google", "code model", "local tools", "low latency"],
+    "detected_language": "en",
+    "content_hash": "mock_hash_004",
+    "status": "ready",
+    "normalization_notes": ["Removed mock prefix from title."]
+  },
+  {
+    "item_id": "item_005",
+    "raw_id": "raw_005",
+    "title": "New AI coding assistant targets non-technical founders",
+    "url": "https://example.com/ai-coding-assistant-founders",
+    "source": {
+      "source_id": "src_producthunt",
+      "name": "Product Hunt",
+      "type": "web",
+      "url": "https://example.com/producthunt-ai-tools"
+    },
+    "published_at": "2026-06-03T06:20:00Z",
+    "fetched_at": "2026-06-03T10:00:00+08:00",
+    "content": "A new mock AI coding assistant positions itself for non-technical founders, emphasizing app scaffolding, plain-language editing, and deployment guidance.",
+    "content_preview": "A new AI coding assistant targets non-technical founders with app scaffolding.",
+    "topic_tags": ["user_need", "AI tools"],
+    "keywords": ["non-technical founders", "app scaffolding", "plain-language editing"],
+    "detected_language": "en",
+    "content_hash": "mock_hash_005",
+    "status": "ready",
+    "normalization_notes": ["Web source content kept as simple extracted text."]
+  },
+  {
+    "item_id": "item_006",
+    "raw_id": "raw_006",
+    "title": "AI developer tools shift pricing toward usage-based plans",
+    "url": "https://example.com/ai-dev-tools-usage-pricing",
+    "source": {
+      "source_id": "src_saas_weekly",
+      "name": "SaaS Weekly",
+      "type": "rss",
+      "url": "https://example.com/saas-weekly-feed"
+    },
+    "published_at": "2026-06-02T12:00:00Z",
+    "fetched_at": "2026-06-03T10:00:00+08:00",
+    "content": "Several mock AI developer tool vendors are testing usage-based plans tied to agent runs, context size, and premium model access.",
+    "content_preview": "AI developer tools test usage-based pricing tied to agent runs and model access.",
+    "topic_tags": ["pricing", "market_signal"],
+    "keywords": ["usage-based pricing", "agent runs", "context size", "premium model"],
+    "detected_language": "en",
+    "content_hash": "mock_hash_006",
+    "status": "ready",
+    "normalization_notes": ["Removed mock prefix from title."]
+  }
+]
+

@@ -1,0 +1,318 @@
+{
+  "requested_mode": "mock",
+  "actual_mode": "mock",
+  "generated_from_fallback": false,
+  "formal_diagnosis_success": true,
+  "preset_id": "ai_coding_tools",
+  "preset_name": "AI 编程工具聚焦",
+  "filtering_rules": {
+    "include_keywords": [
+      "AI coding",
+      "coding agent",
+      "AI agent",
+      "agent workflow",
+      "IDE",
+      "developer tools",
+      "developer experience",
+      "workflow",
+      "Copilot",
+      "Cursor",
+      "repository",
+      "pull request",
+      "code model",
+      "multi-file",
+      "diff"
+    ],
+    "exclude_keywords": [
+      "sponsored",
+      "coupon",
+      "giveaway",
+      "招聘",
+      "广告"
+    ],
+    "require_keyword_match": true,
+    "enabled_source_types": [
+      "rss",
+      "hacker_news",
+      "devto",
+      "web"
+    ],
+    "enabled_categories": [
+      "AI product updates",
+      "AI research",
+      "developer workflow",
+      "developer community",
+      "ai-tools",
+      "developer-tools",
+      "AI IDE",
+      "AI models"
+    ],
+    "min_source_credibility": 0.6,
+    "max_items_before_ai": 25,
+    "source_weighting": {
+      "rss": 1.05,
+      "hacker_news": 1.1,
+      "devto": 0.9,
+      "web": 0.9
+    }
+  },
+  "source_run_summary": {
+    "enabled_sources": [
+      "rss",
+      "web"
+    ],
+    "successful_sources": [
+      "rss",
+      "web"
+    ],
+    "failed_sources": [],
+    "source_counts": {
+      "rss": 4,
+      "web": 2
+    },
+    "warnings": []
+  },
+  "warnings": [],
+  "pipeline_counts": {
+    "raw_items": 6,
+    "normalized_items": 6,
+    "deduped_items": 6,
+    "filtering_before": 6,
+    "filtering_after": 4,
+    "filtered_out": 2
+  },
+  "dedup_summary": {
+    "duplicate_url_removed": 0,
+    "duplicate_title_removed": 0,
+    "raw_items_before_dedup": 6,
+    "raw_items_after_dedup": 6,
+    "duplicate_items_removed": 0
+  },
+  "filtering_summary": {
+    "items_before_filter": 6,
+    "items_after_filter": 4,
+    "filtered_out": 2,
+    "filtered_by_source_type": 0,
+    "filtered_by_category": 2,
+    "filtered_by_credibility": 0,
+    "filtered_by_exclude_keywords": 0,
+    "filtered_by_missing_include_keywords": 0,
+    "truncated_by_max_items": 0,
+    "include_keywords": [
+      "AI coding",
+      "coding agent",
+      "AI agent",
+      "agent workflow",
+      "IDE",
+      "developer tools",
+      "developer experience",
+      "workflow",
+      "Copilot",
+      "Cursor",
+      "repository",
+      "pull request",
+      "code model",
+      "multi-file",
+      "diff"
+    ],
+    "exclude_keywords": [
+      "sponsored",
+      "coupon",
+      "giveaway",
+      "招聘",
+      "广告"
+    ],
+    "require_keyword_match": true,
+    "enabled_source_types": [
+      "rss",
+      "hacker_news",
+      "devto",
+      "web"
+    ],
+    "enabled_categories": [
+      "ai product updates",
+      "ai research",
+      "developer workflow",
+      "developer community",
+      "ai-tools",
+      "developer-tools",
+      "ai ide",
+      "ai models"
+    ],
+    "min_source_credibility": 0.6,
+    "max_items_before_ai": 25,
+    "source_weighting": {
+      "rss": 1.05,
+      "hacker_news": 1.1,
+      "devto": 0.9,
+      "web": 0.9
+    },
+    "source_counts_before_filter": {
+      "rss": 4,
+      "web": 2
+    },
+    "source_counts_after_filter": {
+      "rss": 3,
+      "web": 1
+    },
+    "source_name_counts_before_filter": {
+      "OpenAI Blog": 1,
+      "GitHub Blog": 1,
+      "Cursor Changelog": 1,
+      "Google AI Blog": 1,
+      "Product Hunt": 1,
+      "SaaS Weekly": 1
+    },
+    "source_name_counts_after_filter": {
+      "GitHub Blog": 1,
+      "OpenAI Blog": 1,
+      "Google AI Blog": 1,
+      "Cursor Changelog": 1
+    },
+    "preset": {
+      "preset_id": "ai_coding_tools",
+      "preset_name": "AI 编程工具聚焦",
+      "preset_description": "聚焦 AI coding、agent、IDE 和 developer tools，适合跟踪 AI 开发工具和竞品动态。",
+      "recommended_use_case": "用于评估 AI 编程工具市场变化、竞品动作、开发者工作流和模型能力迭代。"
+    }
+  },
+  "source_type_diagnostics": {
+    "rss": {
+      "source_type": "rss",
+      "raw_count": 4,
+      "normalized_count": 4,
+      "deduped_count": 4,
+      "filtering_before_count": 4,
+      "kept_count": 3,
+      "filtered_count": 1,
+      "retention_rate": 0.75,
+      "filter_reason_counts": {
+        "filtered_by_category": 1
+      },
+      "main_filter_reason": "filtered_by_category",
+      "include_keyword_hit_count": 4,
+      "content_keyword_hit_count": 4,
+      "config_tag_only_keyword_hit_count": 0,
+      "include_keyword_hit_rate": 1.0,
+      "content_keyword_hit_rate": 1.0,
+      "config_tag_only_keyword_hit_rate": 0.0,
+      "exclude_keyword_hit_count": 0,
+      "category_distribution": {
+        "ai tools": 1,
+        "ai product updates": 1,
+        "ai coding tools": 1,
+        "developer workflow": 1,
+        "ai models": 1,
+        "developer tools": 1,
+        "pricing": 1,
+        "market_signal": 1
+      },
+      "credibility_distribution": {
+        "0.90-1.00": 3,
+        "0.60-0.74": 1
+      },
+      "matched_keywords_top": {
+        "developer tools": 2,
+        "coding agent": 1,
+        "repository": 1,
+        "AI coding": 1,
+        "workflow": 1,
+        "Copilot": 1,
+        "pull request": 1,
+        "code model": 1
+      },
+      "content_matched_keywords_top": {
+        "developer tools": 2,
+        "coding agent": 1,
+        "repository": 1,
+        "workflow": 1,
+        "Copilot": 1,
+        "pull request": 1,
+        "code model": 1
+      },
+      "relevance_score_distribution": {
+        "1.3-1.59": 3,
+        "1.6-1.99": 1
+      },
+      "average_relevance_score": 1.539,
+      "sample_filtered_titles": [
+        "AI developer tools shift pricing toward usage-based plans"
+      ],
+      "sample_kept_titles": [
+        "GitHub Copilot expands pull request automation",
+        "OpenAI releases a coding agent workspace",
+        "Google introduces lightweight code model for local developer tools"
+      ]
+    },
+    "web": {
+      "source_type": "web",
+      "raw_count": 2,
+      "normalized_count": 2,
+      "deduped_count": 2,
+      "filtering_before_count": 2,
+      "kept_count": 1,
+      "filtered_count": 1,
+      "retention_rate": 0.5,
+      "filter_reason_counts": {
+        "filtered_by_category": 1
+      },
+      "main_filter_reason": "filtered_by_category",
+      "include_keyword_hit_count": 2,
+      "content_keyword_hit_count": 2,
+      "config_tag_only_keyword_hit_count": 0,
+      "include_keyword_hit_rate": 1.0,
+      "content_keyword_hit_rate": 1.0,
+      "config_tag_only_keyword_hit_rate": 0.0,
+      "exclude_keyword_hit_count": 0,
+      "category_distribution": {
+        "ai ide": 1,
+        "agentic coding": 1,
+        "user_need": 1,
+        "ai tools": 1
+      },
+      "credibility_distribution": {
+        "0.90-1.00": 1,
+        "0.60-0.74": 1
+      },
+      "matched_keywords_top": {
+        "coding agent": 1,
+        "IDE": 1,
+        "Cursor": 1,
+        "multi-file": 1,
+        "diff": 1,
+        "AI coding": 1
+      },
+      "content_matched_keywords_top": {
+        "Cursor": 1,
+        "multi-file": 1,
+        "diff": 1,
+        "AI coding": 1
+      },
+      "relevance_score_distribution": {
+        "1.3-1.59": 1,
+        "<1.3": 1
+      },
+      "average_relevance_score": 1.341,
+      "sample_filtered_titles": [
+        "New AI coding assistant targets non-technical founders"
+      ],
+      "sample_kept_titles": [
+        "Cursor improves multi-file agent editing"
+      ]
+    }
+  },
+  "devto_diagnosis": {
+    "findings": [
+      "Dev.to was not present in this diagnostic run."
+    ]
+  },
+  "hacker_news_diagnosis": {
+    "findings": [
+      "Hacker News was not present in this diagnostic run."
+    ]
+  },
+  "suggested_actions": [
+    "keep_current: Do not adjust source_weighting from this diagnostic alone.",
+    "product_ops_check: Dev.to may be more useful under product_ops or broad_watch than under ai_coding_tools."
+  ]
+}

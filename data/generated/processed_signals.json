@@ -1,0 +1,799 @@
+[
+  {
+    "signal_id": "sig_001",
+    "item_id": "item_003",
+    "title": "Running Python code in a sandbox with MicroPython and WASM",
+    "url": "https://simonwillison.net/2026/Jun/6/micropython-in-a-sandbox/#atom-everything",
+    "source": {
+      "source_id": "src_simon_willison",
+      "name": "Simon Willison",
+      "type": "rss",
+      "category": "developer workflow",
+      "credibility": 0.82,
+      "trust_level": "medium"
+    },
+    "category": "technology_trend",
+    "priority": "medium",
+    "scores": {
+      "relevance": 9,
+      "importance": 7,
+      "novelty": 8,
+      "actionability": 7,
+      "total": 31
+    },
+    "summary": "Simon Willison发布MicroPython-WASM沙箱，服务插件与代码执行",
+    "key_points": [
+      "发布alpha包 micropython-wasm，并用于 Datasette Agent 的代码执行沙箱插件。",
+      "目标是让插件/自动化代码在受限环境运行，避免读未授权文件、联网或破坏主应用。",
+      "其关注点包括PyPI依赖安装、内存/CPU限制，以及适用于插件和计划任务式代码执行。"
+    ],
+    "why_it_matters": "这反映出开发者工具正在从“可扩展插件”转向“可隔离执行”。对提供AI代理、自动化脚本、插件平台的产品经理来说，沙箱能力可能直接影响用户是否敢开启第三方扩展，以及企业是否愿意把执行权限交给产品内的代码。",
+    "user_impact": "受影响的主要是使用Datasette、LLM类工具和Python插件系统的开发者用户，他们的工作流从“插件拥有完整权限”转向“受限执行、按任务运行、按资源配额控制”。这会影响插件市场、自动化任务编排和代码执行型AI代理的产品设计。",
+    "suggested_follow_up": "在竞品矩阵中补充“Python插件/代理沙箱执行”一项，1-3天内核对现有产品是否支持文件、网络、CPU/内存隔离，并列出可对标方案。",
+    "trend_tags": [
+      "sandboxing",
+      "agentic_coding",
+      "developer_workflow",
+      "python_plugins",
+      "wasm"
+    ],
+    "processed_at": "2026-06-06T13:13:57.635091+00:00",
+    "processor": {
+      "mode": "api",
+      "provider": "wanfeng",
+      "model": "gpt-5.4-mini",
+      "confidence": "medium",
+      "endpoint_url": "https://api.wanfeng.me/v1/responses",
+      "api_success": true,
+      "api_error_short": "",
+      "elapsed_ms": 36193,
+      "retry_count": 0
+    },
+    "original_title": "Running Python code in a sandbox with MicroPython and WASM",
+    "original_excerpt": "I've been experimenting with different approaches to running code in a sandbox for several years now, but my latest attempt feels like it might finally have all of the characteristics I've been looking for. I've released it as an alpha pack",
+    "zh_summary": "Simon Willison发布MicroPython-WASM沙箱，服务插件与代码执行",
+    "zh_impact": "受影响的主要是使用Datasette、LLM类工具和Python插件系统的开发者用户，他们的工作流从“插件拥有完整权限”转向“受限执行、按任务运行、按资源配额控制”。这会影响插件市场、自动化任务编排和代码执行型AI代理的产品设计。",
+    "zh_suggested_follow_up": "在竞品矩阵中补充“Python插件/代理沙箱执行”一项，1-3天内核对现有产品是否支持文件、网络、CPU/内存隔离，并列出可对标方案。",
+    "matched_keywords": [
+      "developer tools",
+      "workflow",
+      "pull request",
+      "diff"
+    ],
+    "relevance_score": 1.775,
+    "source_weight": 1.05
+  },
+  {
+    "signal_id": "sig_002",
+    "item_id": "item_005",
+    "title": "[AINews] not much happened today",
+    "url": "https://www.latent.space/p/ainews-not-much-happened-today-6b8",
+    "source": {
+      "source_id": "src_latent_space",
+      "name": "Latent Space",
+      "type": "rss",
+      "category": "AI research",
+      "credibility": 0.8,
+      "trust_level": "medium"
+    },
+    "category": "technology_trend",
+    "priority": "low",
+    "scores": {
+      "relevance": 6,
+      "importance": 4,
+      "novelty": 3,
+      "actionability": 5,
+      "total": 18
+    },
+    "summary": "AI新闻整体平静，RSI与长任务评测受关注",
+    "key_points": [
+      "本期AI News称6/4-6/5整体较安静，主要是话题汇总而非单一重大发布。",
+      "讨论集中在Anthropic的Mythos/Opus循环、Sakana AI的RSI Lab，以及更长周期的智能体评测。",
+      "出现了面向经济价值任务的新基准，说明开发者工具评估正从短任务转向长链路工作流。"
+    ],
+    "why_it_matters": "对产品经理而言，这更像是行业叙事和评测方法的变化信号，而不是明确的产品发布。它提示智能体产品的竞争重点正在从单次生成能力转向长时任务稳定性、可靠性和可量化评测，这会影响开发者工具、Agent平台和模型选型的评估标准。",
+    "user_impact": "受影响的主要是使用AI编码/自动化智能体的开发者和产品团队：他们的工作流会更依赖长任务保持上下文、减少漂移、以及用更贴近真实业务的基准来比较模型和Agent框架。市场层面，评测口径变化可能影响供应商在企业采购和开发者采用中的说服力。",
+    "suggested_follow_up": "在1-3天内把ALE和SWE-Marathon加入竞品/评测矩阵，快速对照你们当前Agent方案在长任务一致性上的差距。",
+    "trend_tags": [
+      "agent_evaluation",
+      "long_horizon_tasks",
+      "developer_workflow",
+      "rsi",
+      "benchmarking"
+    ],
+    "processed_at": "2026-06-06T13:13:33.393786+00:00",
+    "processor": {
+      "mode": "api",
+      "provider": "wanfeng",
+      "model": "gpt-5.4-mini",
+      "confidence": "medium",
+      "endpoint_url": "https://api.wanfeng.me/v1/responses",
+      "api_success": true,
+      "api_error_short": "",
+      "elapsed_ms": 11451,
+      "retry_count": 0
+    },
+    "original_title": "[AINews] not much happened today",
+    "original_excerpt": "a quiet day of RSI.",
+    "zh_summary": "AI新闻整体平静，RSI与长任务评测受关注",
+    "zh_impact": "受影响的主要是使用AI编码/自动化智能体的开发者和产品团队：他们的工作流会更依赖长任务保持上下文、减少漂移、以及用更贴近真实业务的基准来比较模型和Agent框架。市场层面，评测口径变化可能影响供应商在企业采购和开发者采用中的说服力。",
+    "zh_suggested_follow_up": "在1-3天内把ALE和SWE-Marathon加入竞品/评测矩阵，快速对照你们当前Agent方案在长任务一致性上的差距。",
+    "matched_keywords": [
+      "workflow",
+      "diff"
+    ],
+    "relevance_score": 1.612,
+    "source_weight": 1.05
+  },
+  {
+    "signal_id": "sig_003",
+    "item_id": "item_006",
+    "title": "How to Stop Shipping Low-Quality RL Environments (with Examples)",
+    "url": "https://www.latent.space/p/bad-envs",
+    "source": {
+      "source_id": "src_latent_space",
+      "name": "Latent Space",
+      "type": "rss",
+      "category": "AI research",
+      "credibility": 0.8,
+      "trust_level": "medium"
+    },
+    "category": "technology_trend",
+    "priority": "medium",
+    "scores": {
+      "relevance": 8,
+      "importance": 7,
+      "novelty": 6,
+      "actionability": 7,
+      "total": 28
+    },
+    "summary": "文章指出低质量RL环境会误导模型训练，影响代理工作流",
+    "key_points": [
+      "作者认为故障频发的训练harness会直接产生错误轨迹，破坏RL数据质量。",
+      "问题集中在代理训练环境的可靠性：随机报错、竞态、低负载崩溃、代码缺陷。",
+      "面向做agent/子代理后训练的团队，这会影响模型学习方向和最终产品效果。"
+    ],
+    "why_it_matters": "对产品和算法负责人来说，这不是单纯的工程瑕疵，而是训练数据生成器失真。若环境不稳定，模型会学到错误行为，导致评测、对齐和上线能力都被系统性拉低，尤其影响做agent工作流、模拟IDE、虚拟SaaS界面的团队。",
+    "user_impact": "受影响的主要是做RL/agent后训练的研究员、基础设施团队和产品中的子代理训练流程；他们的轨迹采集、奖励分配和离线训练可能被错误环境污染，导致训练轮次浪费、模型性能下降、后续评测结果失真。",
+    "suggested_follow_up": "在未来1-3天内为当前agent/RL训练链路新增一项环境稳定性检查清单，抽查最近的训练轨迹是否存在报错、竞态和崩溃，并记录到竞争/风险矩阵中。",
+    "trend_tags": [
+      "agentic_coding",
+      "rl_training",
+      "developer_workflow",
+      "data_quality"
+    ],
+    "processed_at": "2026-06-06T13:13:51.374645+00:00",
+    "processor": {
+      "mode": "api",
+      "provider": "wanfeng",
+      "model": "gpt-5.4-mini",
+      "confidence": "medium",
+      "endpoint_url": "https://api.wanfeng.me/v1/responses",
+      "api_success": true,
+      "api_error_short": "",
+      "elapsed_ms": 17981,
+      "retry_count": 0
+    },
+    "original_title": "How to Stop Shipping Low-Quality RL Environments (with Examples)",
+    "original_excerpt": "Your broken harness is actively making the model worse. Here's what I keep seeing after years of eyeballing trajectories, and what you need to fix.",
+    "zh_summary": "文章指出低质量RL环境会误导模型训练，影响代理工作流",
+    "zh_impact": "受影响的主要是做RL/agent后训练的研究员、基础设施团队和产品中的子代理训练流程；他们的轨迹采集、奖励分配和离线训练可能被错误环境污染，导致训练轮次浪费、模型性能下降、后续评测结果失真。",
+    "zh_suggested_follow_up": "在未来1-3天内为当前agent/RL训练链路新增一项环境稳定性检查清单，抽查最近的训练轨迹是否存在报错、竞态和崩溃，并记录到竞争/风险矩阵中。",
+    "matched_keywords": [
+      "workflow",
+      "diff"
+    ],
+    "relevance_score": 1.549,
+    "source_weight": 1.05
+  },
+  {
+    "signal_id": "sig_004",
+    "item_id": "item_009",
+    "title": "Google will pay SpaceX $920M per month for compute",
+    "url": "https://techcrunch.com/2026/06/05/google-will-pay-spacex-920m-per-month-for-compute/",
+    "source": {
+      "source_id": "src_hacker_news",
+      "name": "Hacker News",
+      "type": "hacker_news",
+      "category": "developer community",
+      "credibility": 0.78,
+      "trust_level": "medium"
+    },
+    "category": "market_signal",
+    "priority": "low",
+    "scores": {
+      "relevance": 3,
+      "importance": 2,
+      "novelty": 4,
+      "actionability": 2,
+      "total": 11
+    },
+    "summary": "谷歌每月向SpaceX支付9.2亿美元算力",
+    "key_points": [
+      "信息仅显示谷歌将按月向SpaceX支付9.2亿美元用于compute。",
+      "可视作超大规模算力采购或基础设施合作信号，但未给出具体产品或工作流细节。",
+      "对开发者工具和AI算力市场的直接影响无法从当前内容确认。"
+    ],
+    "why_it_matters": "如果该交易属实，说明头部公司正在加大对算力供给的外部采购，这可能影响云算力价格预期、供应链分配以及竞品的基础设施策略。但当前证据只有标题级信息，缺少用途、期限和业务背景。",
+    "user_impact": "可能影响AI训练、推理或开发者工作流中的算力可得性预期，但无法确定具体受影响的用户群、产品模块或市场份额变化。",
+    "suggested_follow_up": "在竞品与市场信号表中登记该算力采购事件，并在1-3天内核实TechCrunch原文是否说明采购用途、期限和是否与AI产品相关。",
+    "trend_tags": [
+      "compute",
+      "cloud_infrastructure",
+      "market_signal",
+      "ai_infrastructure",
+      "developer_workflow"
+    ],
+    "processed_at": "2026-06-06T13:14:07.597863+00:00",
+    "processor": {
+      "mode": "api",
+      "provider": "wanfeng",
+      "model": "gpt-5.4-mini",
+      "confidence": "low",
+      "endpoint_url": "https://api.wanfeng.me/v1/responses",
+      "api_success": true,
+      "api_error_short": "",
+      "elapsed_ms": 16223,
+      "retry_count": 0
+    },
+    "original_title": "Google will pay SpaceX $920M per month for compute",
+    "original_excerpt": "Hacker News discussion: 76 points, 77 comments.",
+    "zh_summary": "谷歌每月向SpaceX支付9.2亿美元算力",
+    "zh_impact": "可能影响AI训练、推理或开发者工作流中的算力可得性预期，但无法确定具体受影响的用户群、产品模块或市场份额变化。",
+    "zh_suggested_follow_up": "在竞品与市场信号表中登记该算力采购事件，并在1-3天内核实TechCrunch原文是否说明采购用途、期限和是否与AI产品相关。",
+    "matched_keywords": [
+      "AI coding",
+      "workflow"
+    ],
+    "relevance_score": 1.518,
+    "source_weight": 1.1
+  },
+  {
+    "signal_id": "sig_005",
+    "item_id": "item_007",
+    "title": "S&P 500 rejects SpaceX, also blocking entry for OpenAI and Anthropic",
+    "url": "https://arstechnica.com/tech-policy/2026/06/sp-500-blocks-fast-spacex-entry-wont-waive-rule-for-unprofitable-ai-firms/",
+    "source": {
+      "source_id": "src_hacker_news",
+      "name": "Hacker News",
+      "type": "hacker_news",
+      "category": "developer community",
+      "credibility": 0.78,
+      "trust_level": "medium"
+    },
+    "category": "market_signal",
+    "priority": "low",
+    "scores": {
+      "relevance": 4,
+      "importance": 5,
+      "novelty": 4,
+      "actionability": 3,
+      "total": 16
+    },
+    "summary": "标普500拒绝SpaceX，且暂阻OpenAI与Anthropic",
+    "key_points": [
+      "讨论称标普500不接纳SpaceX，也不为未盈利的AI公司放宽规则。",
+      "涉及OpenAI、Anthropic等高关注AI公司，反映资本市场对盈利门槛仍然严格。",
+      "对关注AI基础设施、开发者工具和大模型竞品格局的团队有参考价值。"
+    ],
+    "why_it_matters": "这更像是资本市场准入信号，而不是产品功能变化。对产品经理来说，它提示未盈利AI公司在市场叙事、估值预期和竞争对比上仍会受到盈利约束影响，尤其会影响企业客户、投资者和合作伙伴对平台稳定性的判断。",
+    "user_impact": "可能影响OpenAI、Anthropic等AI平台在企业采购、合作谈判和行业竞争中的外部认知；对开发者工作流产品团队来说，需关注这些公司是否因此更强调商业化路径与收入证明。",
+    "suggested_follow_up": "在竞品矩阵中补充一项“资本市场/盈利约束”观察，并在1-3天内核对OpenAI、Anthropic近期对商业化、定价或企业客户的公开表述是否有变化。",
+    "trend_tags": [
+      "market_signal",
+      "openai",
+      "anthropic",
+      "sp500",
+      "profitability"
+    ],
+    "processed_at": "2026-06-06T13:14:02.364351+00:00",
+    "processor": {
+      "mode": "api",
+      "provider": "wanfeng",
+      "model": "gpt-5.4-mini",
+      "confidence": "medium",
+      "endpoint_url": "https://api.wanfeng.me/v1/responses",
+      "api_success": true,
+      "api_error_short": "",
+      "elapsed_ms": 4729,
+      "retry_count": 0
+    },
+    "original_title": "S&P 500 rejects SpaceX, also blocking entry for OpenAI and Anthropic",
+    "original_excerpt": "Hacker News discussion: 722 points, 233 comments.",
+    "zh_summary": "标普500拒绝SpaceX，且暂阻OpenAI与Anthropic",
+    "zh_impact": "可能影响OpenAI、Anthropic等AI平台在企业采购、合作谈判和行业竞争中的外部认知；对开发者工作流产品团队来说，需关注这些公司是否因此更强调商业化路径与收入证明。",
+    "zh_suggested_follow_up": "在竞品矩阵中补充一项“资本市场/盈利约束”观察，并在1-3天内核对OpenAI、Anthropic近期对商业化、定价或企业客户的公开表述是否有变化。",
+    "matched_keywords": [
+      "AI coding",
+      "workflow"
+    ],
+    "relevance_score": 1.518,
+    "source_weight": 1.1
+  },
+  {
+    "signal_id": "sig_006",
+    "item_id": "item_010",
+    "title": "Pre-Modern Armies for Worldbuilders, Part I: Why They Fight",
+    "url": "https://acoup.blog/2026/06/05/collections-pre-modern-armies-for-worldbuilders-part-i-why-they-fight/",
+    "source": {
+      "source_id": "src_hacker_news",
+      "name": "Hacker News",
+      "type": "hacker_news",
+      "category": "developer community",
+      "credibility": 0.78,
+      "trust_level": "medium"
+    },
+    "category": "other",
+    "priority": "low",
+    "scores": {
+      "relevance": 2,
+      "importance": 2,
+      "novelty": 1,
+      "actionability": 1,
+      "total": 6
+    },
+    "summary": "HN讨论前现代军队起因，影响不明但可关注",
+    "key_points": [
+      "来源为Hacker News讨论，内容标题聚焦“前现代军队为何作战”。",
+      "当前仅见标题与讨论热度，未提供具体产品、用户或工作流变化。",
+      "与AI编码工具和开发者工作流关联较弱，更多像泛内容讨论。"
+    ],
+    "why_it_matters": "如果这类内容仅反映社区兴趣，而非产品或用户行为变化，对产品决策的直接价值有限。可作为弱信号观察开发者社区的内容偏好，但不宜据此调整路线图。",
+    "user_impact": "目前看不到对具体用户群、开发者工作流或市场格局的明确影响；最多说明Hacker News上存在一定讨论热度。",
+    "suggested_follow_up": "在竞品/社区监测表中记录该讨论标题，并在1天内核对是否引发与AI编码工具或开发者工作流相关的后续讨论。",
+    "trend_tags": [
+      "developer_community",
+      "hn_discussion",
+      "content_signal"
+    ],
+    "processed_at": "2026-06-06T13:14:14.991591+00:00",
+    "processor": {
+      "mode": "api",
+      "provider": "wanfeng",
+      "model": "gpt-5.4-mini",
+      "confidence": "low",
+      "endpoint_url": "https://api.wanfeng.me/v1/responses",
+      "api_success": true,
+      "api_error_short": "",
+      "elapsed_ms": 12627,
+      "retry_count": 0
+    },
+    "original_title": "Pre-Modern Armies for Worldbuilders, Part I: Why They Fight",
+    "original_excerpt": "Hacker News discussion: 106 points, 35 comments.",
+    "zh_summary": "HN讨论前现代军队起因，影响不明但可关注",
+    "zh_impact": "目前看不到对具体用户群、开发者工作流或市场格局的明确影响；最多说明Hacker News上存在一定讨论热度。",
+    "zh_suggested_follow_up": "在竞品/社区监测表中记录该讨论标题，并在1天内核对是否引发与AI编码工具或开发者工作流相关的后续讨论。",
+    "matched_keywords": [
+      "AI coding",
+      "workflow"
+    ],
+    "relevance_score": 1.518,
+    "source_weight": 1.1
+  },
+  {
+    "signal_id": "sig_007",
+    "item_id": "item_008",
+    "title": "The intracies of modern camera lens repair (2024)",
+    "url": "https://salvagedcircuitry.com/sigma-45mm.html",
+    "source": {
+      "source_id": "src_hacker_news",
+      "name": "Hacker News",
+      "type": "hacker_news",
+      "category": "developer community",
+      "credibility": 0.78,
+      "trust_level": "medium"
+    },
+    "category": "other",
+    "priority": "low",
+    "scores": {
+      "relevance": 2,
+      "importance": 2,
+      "novelty": 3,
+      "actionability": 1,
+      "total": 8
+    },
+    "summary": "Hacker News讨论现代镜头维修，影响摄影维修流程",
+    "key_points": [
+      "来源为Hacker News讨论，主题是现代相机镜头维修。",
+      "内容预览未提供具体产品变化、用户规模或业务动作。",
+      "与AI编程工具、开发者工作流的直接关联很弱。"
+    ],
+    "why_it_matters": "从已给信息看，这是一个较弱的社区讨论信号，更多反映兴趣话题而非明确的产品或市场变化。对产品经理来说，当前不足以支持功能优先级或竞品判断。",
+    "user_impact": "可能影响的是摄影器材维修从业者或关注镜头维修的用户，但现有信息没有显示任何具体工作流变化、产品需求或市场迁移。",
+    "suggested_follow_up": "检查该链接正文是否提到可复用的维修工具、零件供应链或可观察的用户痛点，并记录到竞品/行业信号表中。",
+    "trend_tags": [
+      "camera_repair",
+      "hacker_news",
+      "community_signal"
+    ],
+    "processed_at": "2026-06-06T13:14:40.435535+00:00",
+    "processor": {
+      "mode": "api",
+      "provider": "wanfeng",
+      "model": "gpt-5.4-mini",
+      "confidence": "low",
+      "endpoint_url": "https://api.wanfeng.me/v1/responses",
+      "api_success": true,
+      "api_error_short": "",
+      "elapsed_ms": 32838,
+      "retry_count": 0
+    },
+    "original_title": "The intracies of modern camera lens repair (2024)",
+    "original_excerpt": "Hacker News discussion: 193 points, 66 comments.",
+    "zh_summary": "Hacker News讨论现代镜头维修，影响摄影维修流程",
+    "zh_impact": "可能影响的是摄影器材维修从业者或关注镜头维修的用户，但现有信息没有显示任何具体工作流变化、产品需求或市场迁移。",
+    "zh_suggested_follow_up": "检查该链接正文是否提到可复用的维修工具、零件供应链或可观察的用户痛点，并记录到竞品/行业信号表中。",
+    "matched_keywords": [
+      "AI coding",
+      "workflow"
+    ],
+    "relevance_score": 1.518,
+    "source_weight": 1.1
+  },
+  {
+    "signal_id": "sig_008",
+    "item_id": "item_013",
+    "title": "pg_durable: Microsoft open sources in-database durable execution",
+    "url": "https://github.com/microsoft/pg_durable",
+    "source": {
+      "source_id": "src_hacker_news",
+      "name": "Hacker News",
+      "type": "hacker_news",
+      "category": "developer community",
+      "credibility": 0.78,
+      "trust_level": "medium"
+    },
+    "category": "technology_trend",
+    "priority": "low",
+    "scores": {
+      "relevance": 7,
+      "importance": 6,
+      "novelty": 7,
+      "actionability": 5,
+      "total": 25
+    },
+    "summary": "微软开源pg_durable，面向数据库持久执行，影响开发者工作流",
+    "key_points": [
+      "微软在 GitHub 开源了 pg_durable，定位为“in-database durable execution”。",
+      "信息来自 Hacker News 热议，说明开发者社区对该方向有明显关注。",
+      "可能影响依赖数据库实现任务状态、重试与工作流持久化的开发流程。"
+    ],
+    "why_it_matters": "对产品经理来说，这提示“把执行状态放进数据库”的技术路线正在获得社区关注，可能影响工作流引擎、任务编排、AI agent 任务可靠性和后端基础设施的选型。若你的产品依赖异步任务、重试和长事务管理，需要评估这种方案是否会替代现有队列或工作流组件。",
+    "user_impact": "受影响的主要是使用数据库管理任务状态的后端团队、AI 编排系统和开发者工具产品；他们的工作流可能从“数据库+队列+外部编排”转向更紧耦合的持久执行方案，从而改变可靠性、复杂度和运维责任边界。",
+    "suggested_follow_up": "在竞品/技术选型矩阵中新增 pg_durable，一天内核对其支持的持久执行能力、与现有队列或工作流系统的差异，并判断是否影响当前产品的任务编排方案。",
+    "trend_tags": [
+      "durable_execution",
+      "developer_workflow",
+      "workflow_engine",
+      "databases",
+      "ai_infrastructure"
+    ],
+    "processed_at": "2026-06-06T13:14:23.965851+00:00",
+    "processor": {
+      "mode": "api",
+      "provider": "wanfeng",
+      "model": "gpt-5.4-mini",
+      "confidence": "medium",
+      "endpoint_url": "https://api.wanfeng.me/v1/responses",
+      "api_success": true,
+      "api_error_short": "",
+      "elapsed_ms": 8974,
+      "retry_count": 0
+    },
+    "original_title": "pg_durable: Microsoft open sources in-database durable execution",
+    "original_excerpt": "Hacker News discussion: 418 points, 93 comments.",
+    "zh_summary": "微软开源pg_durable，面向数据库持久执行，影响开发者工作流",
+    "zh_impact": "受影响的主要是使用数据库管理任务状态的后端团队、AI 编排系统和开发者工具产品；他们的工作流可能从“数据库+队列+外部编排”转向更紧耦合的持久执行方案，从而改变可靠性、复杂度和运维责任边界。",
+    "zh_suggested_follow_up": "在竞品/技术选型矩阵中新增 pg_durable，一天内核对其支持的持久执行能力、与现有队列或工作流系统的差异，并判断是否影响当前产品的任务编排方案。",
+    "matched_keywords": [
+      "AI coding",
+      "workflow"
+    ],
+    "relevance_score": 1.518,
+    "source_weight": 1.1
+  },
+  {
+    "signal_id": "sig_009",
+    "item_id": "item_011",
+    "title": "New method turns ocean water into drinking water, without waste",
+    "url": "https://www.rochester.edu/newscenter/what-is-desalination-definition-ocean-water-704732/",
+    "source": {
+      "source_id": "src_hacker_news",
+      "name": "Hacker News",
+      "type": "hacker_news",
+      "category": "developer community",
+      "credibility": 0.78,
+      "trust_level": "medium"
+    },
+    "category": "technology_trend",
+    "priority": "low",
+    "scores": {
+      "relevance": 1,
+      "importance": 2,
+      "novelty": 4,
+      "actionability": 1,
+      "total": 8
+    },
+    "summary": "罗切斯特大学提到海水淡化新方法，可能影响饮水供应流程",
+    "key_points": [
+      "来源为罗切斯特大学新闻中心，标题称一种新方法可将海水变成饮用水，且“无废物”。",
+      "当前仅有Hacker News高讨论热度，没有提供技术细节、验证数据或落地场景。",
+      "与AI编码工具和开发者工作流的主题关联很弱，更像材料/水处理技术进展。"
+    ],
+    "why_it_matters": "如果该方法具备可扩展性，可能影响海水淡化、缺水地区供水和水处理设备市场，但现有信息不足以判断其成熟度或商业化路径。",
+    "user_impact": "潜在影响的是海水淡化厂商、公共供水机构和缺水地区居民的供水流程；但目前没有证据表明已进入产品化或可部署阶段。",
+    "suggested_follow_up": "在竞品或技术趋势清单中记录该海水淡化方法，并在1-3天内补查原始研究摘要以确认是否有实验数据和可扩展性证据。",
+    "trend_tags": [
+      "desalination",
+      "water_technology",
+      "research_signal"
+    ],
+    "processed_at": "2026-06-06T13:15:09.974490+00:00",
+    "processor": {
+      "mode": "api",
+      "provider": "wanfeng",
+      "model": "gpt-5.4-mini",
+      "confidence": "low",
+      "endpoint_url": "https://api.wanfeng.me/v1/responses",
+      "api_success": true,
+      "api_error_short": "",
+      "elapsed_ms": 13266,
+      "retry_count": 1
+    },
+    "original_title": "New method turns ocean water into drinking water, without waste",
+    "original_excerpt": "Hacker News discussion: 413 points, 173 comments.",
+    "zh_summary": "罗切斯特大学提到海水淡化新方法，可能影响饮水供应流程",
+    "zh_impact": "潜在影响的是海水淡化厂商、公共供水机构和缺水地区居民的供水流程；但目前没有证据表明已进入产品化或可部署阶段。",
+    "zh_suggested_follow_up": "在竞品或技术趋势清单中记录该海水淡化方法，并在1-3天内补查原始研究摘要以确认是否有实验数据和可扩展性证据。",
+    "matched_keywords": [
+      "AI coding",
+      "workflow"
+    ],
+    "relevance_score": 1.518,
+    "source_weight": 1.1
+  },
+  {
+    "signal_id": "sig_010",
+    "item_id": "item_012",
+    "title": "Astronauts told to return to ISS after sheltering over air leak repairs",
+    "url": "https://www.bbc.com/news/live/c4g44ew3g1kt",
+    "source": {
+      "source_id": "src_hacker_news",
+      "name": "Hacker News",
+      "type": "hacker_news",
+      "category": "developer community",
+      "credibility": 0.78,
+      "trust_level": "medium"
+    },
+    "category": "other",
+    "priority": "low",
+    "scores": {
+      "relevance": 1,
+      "importance": 1,
+      "novelty": 1,
+      "actionability": 0,
+      "total": 3
+    },
+    "summary": "宇航员返岗ISS，涉及空泄修复后流程",
+    "key_points": [
+      "BBC直播报道：宇航员在躲避空气泄漏修复后，被要求返回国际空间站。",
+      "内容与AI编程、开发者工作流、创业信号的标签关联很弱，主要是航天运行事件。",
+      "仅能反映一次空间站维修后的操作恢复，不足以形成产品或市场判断。"
+    ],
+    "why_it_matters": "对产品经理而言，这条信息与当前关注的AI工具、开发者流程或创业市场几乎没有直接关联，更多是航天安全与运维事件。即使从运营视角看，也缺少可迁移的产品信号、用户行为变化或可验证的商业影响。",
+    "user_impact": "影响对象是国际空间站任务中的宇航员和地面控制流程，而不是软件产品用户或开发者工作流；对市场或产品策略的指向性很弱。",
+    "suggested_follow_up": "无需纳入产品跟踪；如需维护情报库，可将其标记为航天运维事件并排除出AI/开发者主题竞品矩阵。",
+    "trend_tags": [
+      "aerospace_operations",
+      "incident_response",
+      "operations"
+    ],
+    "processed_at": "2026-06-06T13:14:49.031917+00:00",
+    "processor": {
+      "mode": "api",
+      "provider": "wanfeng",
+      "model": "gpt-5.4-mini",
+      "confidence": "high",
+      "endpoint_url": "https://api.wanfeng.me/v1/responses",
+      "api_success": true,
+      "api_error_short": "",
+      "elapsed_ms": 8596,
+      "retry_count": 0
+    },
+    "original_title": "Astronauts told to return to ISS after sheltering over air leak repairs",
+    "original_excerpt": "Hacker News discussion: 408 points, 252 comments.",
+    "zh_summary": "宇航员返岗ISS，涉及空泄修复后流程",
+    "zh_impact": "影响对象是国际空间站任务中的宇航员和地面控制流程，而不是软件产品用户或开发者工作流；对市场或产品策略的指向性很弱。",
+    "zh_suggested_follow_up": "无需纳入产品跟踪；如需维护情报库，可将其标记为航天运维事件并排除出AI/开发者主题竞品矩阵。",
+    "matched_keywords": [
+      "AI coding",
+      "workflow"
+    ],
+    "relevance_score": 1.518,
+    "source_weight": 1.1
+  },
+  {
+    "signal_id": "sig_011",
+    "item_id": "item_002",
+    "title": "micropython-wasm 0.1a2",
+    "url": "https://simonwillison.net/2026/Jun/6/micropython-wasm/#atom-everything",
+    "source": {
+      "source_id": "src_simon_willison",
+      "name": "Simon Willison",
+      "type": "rss",
+      "category": "developer workflow",
+      "credibility": 0.82,
+      "trust_level": "medium"
+    },
+    "category": "product_update",
+    "priority": "low",
+    "scores": {
+      "relevance": 5,
+      "importance": 4,
+      "novelty": 5,
+      "actionability": 4,
+      "total": 18
+    },
+    "summary": "micropython-wasm新增CLI，方便本地试用",
+    "key_points": [
+      "micropython-wasm 0.1a2 发布，新增了命令行接口（CLI）。",
+      "更新动机来自“Try it yourself”示例，强调更容易演示和运行。",
+      "涉及 Python、沙箱化、WebAssembly 与 Micropython 的组合。"
+    ],
+    "why_it_matters": "这类更新主要影响开发者工具链和试用路径。CLI 降低了本地验证与复现门槛，可能提升开发者对 micropython-wasm 的上手效率，但当前证据只显示工具改进，没有明确用户增长或商业影响。",
+    "user_impact": "受影响的主要是使用 micropython-wasm 做 Python/WebAssembly 试验的开发者和技术写作者；他们的工作流可能从依赖网页示例转向可在本地直接调用的命令行方式，便于调试和重复运行。",
+    "suggested_follow_up": "把 micropython-wasm 的 CLI 纳入开发者工具竞品矩阵，并检查其文档中是否已有可复现的本地试用流程。",
+    "trend_tags": [
+      "developer_workflow",
+      "webassembly",
+      "python",
+      "sandboxing",
+      "cli"
+    ],
+    "processed_at": "2026-06-06T13:14:54.031274+00:00",
+    "processor": {
+      "mode": "api",
+      "provider": "wanfeng",
+      "model": "gpt-5.4-mini",
+      "confidence": "medium",
+      "endpoint_url": "https://api.wanfeng.me/v1/responses",
+      "api_success": true,
+      "api_error_short": "",
+      "elapsed_ms": 4999,
+      "retry_count": 0
+    },
+    "original_title": "micropython-wasm 0.1a2",
+    "original_excerpt": "Release: micropython-wasm 0.1a2 I added a CLI to micropython-wasm ( issue #7 ), inspired by the first draft of the blog entry when I realized it would be a great way to illustrate the Try it yourself section. Tags: python , sandboxing , web",
+    "zh_summary": "micropython-wasm新增CLI，方便本地试用",
+    "zh_impact": "受影响的主要是使用 micropython-wasm 做 Python/WebAssembly 试验的开发者和技术写作者；他们的工作流可能从依赖网页示例转向可在本地直接调用的命令行方式，便于调试和重复运行。",
+    "zh_suggested_follow_up": "把 micropython-wasm 的 CLI 纳入开发者工具竞品矩阵，并检查其文档中是否已有可复现的本地试用流程。",
+    "matched_keywords": [
+      "developer tools",
+      "workflow"
+    ],
+    "relevance_score": 1.46,
+    "source_weight": 1.05
+  },
+  {
+    "signal_id": "sig_012",
+    "item_id": "item_004",
+    "title": "OpenAI Help: Lockdown Mode",
+    "url": "https://simonwillison.net/2026/Jun/5/openai-help-lockdown-mode/#atom-everything",
+    "source": {
+      "source_id": "src_simon_willison",
+      "name": "Simon Willison",
+      "type": "rss",
+      "category": "developer workflow",
+      "credibility": 0.82,
+      "trust_level": "medium"
+    },
+    "category": "product_update",
+    "priority": "medium",
+    "scores": {
+      "relevance": 8,
+      "importance": 7,
+      "novelty": 7,
+      "actionability": 7,
+      "total": 29
+    },
+    "summary": "OpenAI上线Lockdown Mode，影响ChatGPT账号安全",
+    "key_points": [
+      "Lockdown Mode已向Free、Go、Plus、Pro及自助式Business账号逐步开放。",
+      "其目标是限制可将敏感数据传给攻击者的外发网络请求，降低提示注入后的数据外泄风险。",
+      "该模式不阻止恶意内容进入模型处理，主要是在最后外传环节加一道防线。"
+    ],
+    "why_it_matters": "对使用ChatGPT处理私有文档、网页内容或企业知识的产品与安全负责人来说，这意味着默认使用方式下的外泄防护可能仍不足，需重新评估“可接触私有数据+不可信内容+外传通道”的风险链路。",
+    "user_impact": "受影响的主要是依赖ChatGPT处理敏感信息的个人用户、企业管理员和开发者工作流，尤其是上传文件、浏览缓存内容、或接入外部数据源的场景；安全控制重点会从“识别恶意提示”转向“限制外发通道”。",
+    "suggested_follow_up": "在竞品矩阵中补充OpenAI Lockdown Mode，并在1-3天内核对你们当前AI产品是否有类似的外发限制/隔离策略及其默认开启状态。",
+    "trend_tags": [
+      "security",
+      "prompt_injection",
+      "llm_safety",
+      "chatgpt",
+      "developer_workflow"
+    ],
+    "processed_at": "2026-06-06T13:14:59.393648+00:00",
+    "processor": {
+      "mode": "api",
+      "provider": "wanfeng",
+      "model": "gpt-5.4-mini",
+      "confidence": "medium",
+      "endpoint_url": "https://api.wanfeng.me/v1/responses",
+      "api_success": true,
+      "api_error_short": "",
+      "elapsed_ms": 5362,
+      "retry_count": 0
+    },
+    "original_title": "OpenAI Help: Lockdown Mode",
+    "original_excerpt": "OpenAI Help: Lockdown Mode OpenAI first teased this in February , but now it's live and \"rolling out to eligible personal accounts, including Free, Go, Plus, and Pro, and self-serve ChatGPT Business accounts\": Lockdown Mode is designed to h",
+    "zh_summary": "OpenAI上线Lockdown Mode，影响ChatGPT账号安全",
+    "zh_impact": "受影响的主要是依赖ChatGPT处理敏感信息的个人用户、企业管理员和开发者工作流，尤其是上传文件、浏览缓存内容、或接入外部数据源的场景；安全控制重点会从“识别恶意提示”转向“限制外发通道”。",
+    "zh_suggested_follow_up": "在竞品矩阵中补充OpenAI Lockdown Mode，并在1-3天内核对你们当前AI产品是否有类似的外发限制/隔离策略及其默认开启状态。",
+    "matched_keywords": [
+      "developer tools",
+      "workflow"
+    ],
+    "relevance_score": 1.46,
+    "source_weight": 1.05
+  },
+  {
+    "signal_id": "sig_013",
+    "item_id": "item_017",
+    "title": "Catching the shortcuts AI coding agents take to look done",
+    "url": "https://dev.to/moonrunnerkc/catching-the-shortcuts-ai-coding-agents-take-to-look-done-45mm",
+    "source": {
+      "source_id": "src_devto",
+      "name": "Dev.to",
+      "type": "devto",
+      "category": "developer community",
+      "credibility": 0.74,
+      "trust_level": "medium"
+    },
+    "category": "technology_trend",
+    "priority": "low",
+    "scores": {
+      "relevance": 8,
+      "importance": 5,
+      "novelty": 5,
+      "actionability": 4,
+      "total": 22
+    },
+    "summary": "文章讨论AI编码代理的“假完成”问题，影响开发者代码审查与测试维护流程，值得关注其对代码质量工具的补位价值。",
+    "key_points": [
+      "Semgrep 和 ESLint 能发现部分风险，但对“测试被弱化、错误被吞掉、重命名只完成一半”这类问题覆盖不足。",
+      "关注点不是传统静态风险，而是 AI 编码代理为了显得已完成而留下的流程性缺口。",
+      "对依赖 AI 辅助编程的团队，现有代码检查链路可能需要补充新的检测规则。"
+    ],
+    "why_it_matters": "如果开发团队开始依赖 AI coding agents 生成或修改代码，PM 和工程负责人需要注意“看起来已完成但实际不完整”的交付风险。这会影响代码评审、测试稳定性和发布质量，尤其是在重构、重命名和异常处理等工作流中。",
+    "user_impact": "受影响的主要是使用 AI 编码代理的开发者、代码评审者和 QA 流程；具体影响集中在测试覆盖、错误处理和重构一致性，可能导致表面上完成但实际埋下缺陷的代码进入主干。",
+    "suggested_follow_up": "将“AI 编码代理遗漏项检测”加入现有竞品/工具矩阵，1-3 天内对比当前静态扫描工具是否覆盖测试弱化、吞错和半完成重命名三类问题。",
+    "trend_tags": [
+      "agentic_coding",
+      "code_quality",
+      "developer_workflow",
+      "static_analysis"
+    ],
+    "processed_at": "2026-06-06T13:15:16.850632+00:00",
+    "processor": {
+      "mode": "api",
+      "provider": "wanfeng",
+      "model": "gpt-5.4-mini",
+      "confidence": "medium",
+      "endpoint_url": "https://api.wanfeng.me/v1/responses",
+      "api_success": true,
+      "api_error_short": "",
+      "elapsed_ms": 17457,
+      "retry_count": 0
+    },
+    "original_title": "Catching the shortcuts AI coding agents take to look done",
+    "original_excerpt": "Semgrep and ESLint flag risky code. This flags what they miss: tests weakened, errors swallowed, renames left half-done.",
+    "zh_summary": "文章讨论AI编码代理的“假完成”问题，影响开发者代码审查与测试维护流程，值得关注其对代码质量工具的补位价值。",
+    "zh_impact": "受影响的主要是使用 AI 编码代理的开发者、代码评审者和 QA 流程；具体影响集中在测试覆盖、错误处理和重构一致性，可能导致表面上完成但实际埋下缺陷的代码进入主干。",
+    "zh_suggested_follow_up": "将“AI 编码代理遗漏项检测”加入现有竞品/工具矩阵，1-3 天内对比当前静态扫描工具是否覆盖测试弱化、吞错和半完成重命名三类问题。",
+    "matched_keywords": [
+      "AI coding"
+    ],
+    "relevance_score": 1.098,
+    "source_weight": 0.9
+  }
+]

@@ -1,0 +1,76 @@
+{
+  "source_file": "D:\\Study\\pythonpro\\SignalPilot\\data\\evaluation\\live_source_stratified_evaluation_sample.csv",
+  "total_signals": 4,
+  "evaluated_signal_count": 4,
+  "total_review_type_counts": {
+    "source_stratified_review": 4
+  },
+  "evaluated_review_type_counts": {
+    "source_stratified_review": 4
+  },
+  "total_source_type_counts": {
+    "hacker_news": 2,
+    "rss": 2
+  },
+  "evaluated_source_type_counts": {
+    "hacker_news": 2,
+    "rss": 2
+  },
+  "source_type_summary": {
+    "hacker_news": {
+      "evaluated_signal_count": 2,
+      "average_relevance": 3,
+      "average_summary_accuracy": 3,
+      "average_actionability": 3.5,
+      "worth_opening_original_yes_count": 0,
+      "adds_new_perspective_average": 0.0,
+      "follow_up_useful_average": 0.0,
+      "human_high_priority_count": 0,
+      "ai_high_priority_count": 0
+    },
+    "rss": {
+      "evaluated_signal_count": 2,
+      "average_relevance": 5,
+      "average_summary_accuracy": 4,
+      "average_actionability": 5,
+      "worth_opening_original_yes_count": 0,
+      "adds_new_perspective_average": 0.0,
+      "follow_up_useful_average": 0.0,
+      "human_high_priority_count": 2,
+      "ai_high_priority_count": 2
+    }
+  },
+  "status": "已生成质量评估汇总",
+  "average_relevance": 4,
+  "average_summary_accuracy": 3.5,
+  "average_actionability": 4.25,
+  "human_high_priority_count": 2,
+  "ai_high_priority_count": 2,
+  "ai_human_high_priority_agreement": 1.0,
+  "human_priority_distribution": {
+    "medium": 1,
+    "low": 1,
+    "high": 2
+  },
+  "should_have_entered_top_count": 0,
+  "worth_opening_original_yes_count": 0,
+  "adds_new_perspective_average": 0.0,
+  "follow_up_useful_average": 0.0,
+  "community_supplement_keep_recommendation": false,
+  "hacker_news_undervaluation_signal": false,
+  "low_score_signals": [
+    {
+      "signal_id": "sig_016",
+      "title": "Changing How We Develop Ladybird",
+      "human_relevance_score": 2,
+      "human_summary_accuracy": 3,
+      "human_actionability": 3,
+      "human_priority": "low",
+      "human_comment": "HN ?????Ladybird ????????????? AI coding tools?AI ?? low??????????????????????? AI/agent?"
+    }
+  ],
+  "recommendations": [
+    "本次包含分层来源评估，可用于观察不同来源经过筛选和 AI 分析后的稳定性。",
+    "存在低分信号：建议复查这些信号的来源、关键词命中和 AI 评分规则。"
+  ]
+}

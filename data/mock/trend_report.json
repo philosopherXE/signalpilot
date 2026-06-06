@@ -1,0 +1,100 @@
+{
+  "report_id": "report_2026_06_03_mock",
+  "title": "SignalPilot Daily Insight Report: AI Coding Tools",
+  "monitoring_topic": "AI coding tools",
+  "period": {
+    "start": "2026-06-03T00:00:00+08:00",
+    "end": "2026-06-03T23:59:59+08:00"
+  },
+  "generated_at": "2026-06-03T10:30:00+08:00",
+  "source_count": 6,
+  "raw_item_count": 6,
+  "processed_signal_count": 6,
+  "top_signals": [
+    {
+      "signal_id": "sig_001",
+      "title": "OpenAI releases a coding agent workspace",
+      "category": "product_update",
+      "priority": "high",
+      "total_score": 36,
+      "reason": "Strong relevance to repository-level agent workflows and high product impact."
+    },
+    {
+      "signal_id": "sig_002",
+      "title": "GitHub Copilot expands pull request automation",
+      "category": "competitor_move",
+      "priority": "high",
+      "total_score": 33,
+      "reason": "Shows workflow expansion from coding help to review and merge support."
+    },
+    {
+      "signal_id": "sig_003",
+      "title": "Cursor improves multi-file agent editing",
+      "category": "product_update",
+      "priority": "high",
+      "total_score": 33,
+      "reason": "Highlights trust and controllability as product differentiators."
+    }
+  ],
+  "high_priority_trends": [
+    {
+      "trend": "AI coding tools are shifting from autocomplete to agentic task execution.",
+      "evidence_signal_ids": ["sig_001", "sig_002", "sig_003"],
+      "product_meaning": "Users may start evaluating products by whether they can complete workflow-level tasks, not just generate code snippets.",
+      "priority": "high"
+    },
+    {
+      "trend": "Trust controls are becoming central to AI IDE adoption.",
+      "evidence_signal_ids": ["sig_003", "sig_004"],
+      "product_meaning": "Diff previews, context visibility, and model speed may become key UX requirements.",
+      "priority": "high"
+    },
+    {
+      "trend": "The market is expanding from professional developers to non-technical builders.",
+      "evidence_signal_ids": ["sig_005"],
+      "product_meaning": "Future products may need separate onboarding, explanation, and deployment flows for beginner users.",
+      "priority": "medium"
+    }
+  ],
+  "competitor_or_industry_updates": [
+    {
+      "name": "OpenAI",
+      "update": "Mock signal suggests movement toward repository-level coding workspaces.",
+      "related_signal_id": "sig_001"
+    },
+    {
+      "name": "GitHub Copilot",
+      "update": "Mock signal suggests deeper pull request workflow automation.",
+      "related_signal_id": "sig_002"
+    },
+    {
+      "name": "Cursor",
+      "update": "Mock signal suggests continued investment in multi-file agent editing.",
+      "related_signal_id": "sig_003"
+    },
+    {
+      "name": "AI developer tools market",
+      "update": "Mock signal suggests usage-based pricing tied to agent runs and premium model access.",
+      "related_signal_id": "sig_006"
+    }
+  ],
+  "user_impact_assessment": [
+    "Professional developers may increasingly expect AI tools to understand repository context and complete multi-step tasks.",
+    "Engineering teams may value fewer tool switches across coding, review, testing, and merge workflows.",
+    "Non-technical builders may need more guided product experiences, especially around deployment and debugging.",
+    "Usage-based pricing may create demand for clearer cost previews and run limits."
+  ],
+  "recommended_actions": [
+    "Build a competitor comparison table covering OpenAI, GitHub Copilot, Cursor, and Google across agent workflow depth.",
+    "Interview 3-5 developers about trust barriers when accepting multi-file AI-generated changes.",
+    "Collect pricing pages from major AI coding tools and compare seat-based vs usage-based packaging.",
+    "Prototype report sections that separate product updates, market signals, and user impact for faster PM review."
+  ],
+  "metadata": {
+    "mode": "mock",
+    "model": "mock-signalpilot-v1",
+    "generated_from": "data/mock/processed_signals.json",
+    "notes": "This report is mock data for validating the SignalPilot MVP data flow."
+  }
+}
+

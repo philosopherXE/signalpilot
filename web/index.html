@@ -1,0 +1,213 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>SignalPilot 产品情报工作台</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="shell">
+      <header class="hero">
+        <div>
+          <p class="eyebrow">产品情报监测</p>
+          <h1>SignalPilot</h1>
+          <p class="positioning">
+            将分散的 RSS 与公开信息转化为可评分信号、趋势洞察和可跟进动作的本地情报工作台。
+          </p>
+        </div>
+        <div class="hero-panel">
+          <span class="panel-label">监测主题</span>
+          <strong id="topic">Loading...</strong>
+          <span id="runId" class="run-id"></span>
+          <span id="generatedAt" class="timestamp"></span>
+        </div>
+      </header>
+
+      <section id="warningPanel" class="warning-panel hidden"></section>
+      <section id="archivePanel" class="archive-panel hidden"></section>
+
+      <section class="panel preset-panel">
+        <div class="section-heading">
+          <span>策略</span>
+          <h2>当前主题策略</h2>
+        </div>
+        <div id="presetInfo" class="preset-info"></div>
+      </section>
+
+      <section class="metrics" aria-label="本次运行摘要">
+        <article class="metric-card">
+          <span>数据模式</span>
+          <strong id="actualMode">-</strong>
+          <small id="requestedMode">请求 -</small>
+        </article>
+        <article class="metric-card">
+          <span>输入条目</span>
+          <strong id="inputCount">-</strong>
+          <small>已纳入分析</small>
+        </article>
+        <article class="metric-card">
+          <span>输出信号</span>
+          <strong id="signalCount">-</strong>
+          <small>已完成处理</small>
+        </article>
+        <article class="metric-card priority">
+          <span>高优先级</span>
+          <strong id="highPriorityCount">-</strong>
+          <small>需要重点关注</small>
+        </article>
+        <article class="metric-card">
+          <span>Fallback</span>
+          <strong id="fallbackUsed">-</strong>
+          <small id="warningCount">warnings -</small>
+        </article>
+      </section>
+
+      <section class="panel filter-panel">
+        <div class="section-heading">
+          <span>聚焦</span>
+          <h2>筛选策略与结果</h2>
+        </div>
+        <div id="filteringSummary" class="filtering-grid"></div>
+      </section>
+
+      <section class="panel source-panel">
+        <div class="section-heading">
+          <span>治理</span>
+          <h2>来源贡献概览</h2>
+        </div>
+        <div id="sourceGovernance" class="source-governance"></div>
+      </section>
+
+      <section class="panel api-scope-panel">
+        <div class="section-heading">
+          <span>API</span>
+          <h2>API 分析范围</h2>
+        </div>
+        <div id="apiScope" class="filtering-grid"></div>
+      </section>
+
+      <section class="panel time-window-panel">
+        <div class="section-heading">
+          <span>日报</span>
+          <h2>时间窗口</h2>
+        </div>
+        <div id="timeWindow" class="filtering-grid"></div>
+      </section>
+
+      <section class="dashboard-grid">
+        <section class="panel main-panel">
+          <div class="section-heading">
+            <span>今日</span>
+            <h2>关键信号</h2>
+          </div>
+          <div id="topSignals" class="signal-list"></div>
+        </section>
+
+        <aside class="panel">
+          <div class="section-heading">
+            <span>优先级</span>
+            <h2>趋势雷达</h2>
+          </div>
+          <div id="trends" class="trend-list"></div>
+        </aside>
+      </section>
+
+      <section class="panel community-supplement-panel">
+        <div class="section-heading">
+          <span>探索</span>
+          <h2>社区弱信号补充区</h2>
+        </div>
+        <div id="communitySupplement" class="signal-list"></div>
+      </section>
+
+      <section class="lower-grid">
+        <section class="panel">
+          <div class="section-heading">
+            <span>市场</span>
+            <h2>竞品 / 行业动态</h2>
+          </div>
+          <ul id="updates" class="compact-list"></ul>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading">
+            <span>用户</span>
+            <h2>用户影响判断</h2>
+          </div>
+          <ul id="impacts" class="compact-list"></ul>
+        </section>
+
+        <section class="panel">
+          <div class="section-heading">
+            <span>下一步</span>
+            <h2>建议跟进动作</h2>
+          </div>
+          <ol id="actions" class="action-list"></ol>
+        </section>
+      </section>
+
+      <section class="credibility panel">
+        <div class="section-heading">
+          <span>方法</span>
+          <h2>数据来源与可信度说明</h2>
+        </div>
+        <div id="credibilityNotes" class="credibility-grid"></div>
+      </section>
+
+      <section class="panel history-panel">
+        <div class="section-heading">
+          <span>归档</span>
+          <h2>历史趋势对比</h2>
+        </div>
+        <div id="historyComparison" class="history-comparison"></div>
+      </section>
+
+      <section class="panel preset-comparison-panel">
+        <div class="section-heading">
+          <span>实验</span>
+          <h2>预设策略对比</h2>
+        </div>
+        <div id="presetComparison" class="preset-comparison"></div>
+      </section>
+
+      <section class="panel evaluation-panel">
+        <div class="section-heading">
+          <span>反馈</span>
+          <h2>质量评估</h2>
+        </div>
+        <div id="evaluationSummary" class="evaluation-summary"></div>
+      </section>
+      <section class="panel source-diversity-panel">
+        <div class="section-heading">
+          <span>诊断</span>
+          <h2>来源多样性诊断</h2>
+        </div>
+        <div id="sourceDiversity" class="source-diversity"></div>
+      </section>
+      <section class="panel filter-diagnostics-panel">
+        <div class="section-heading">
+          <span>过滤</span>
+          <h2>过滤诊断</h2>
+        </div>
+        <div id="filterDiagnostics" class="filter-diagnostics"></div>
+      </section>
+      <section class="panel acceptance-batch-panel">
+        <div class="section-heading">
+          <span>验收</span>
+          <h2>正式 live/API 批量验收</h2>
+        </div>
+        <div id="acceptanceBatch" class="acceptance-batch"></div>
+      </section>
+      <section class="panel regression-panel">
+        <div class="section-heading">
+          <span>回归</span>
+          <h2>真实数据质量回归检查</h2>
+        </div>
+        <div id="regressionCheck" class="regression-check"></div>
+      </section>
+    </main>
+
+    <script src="app.js"></script>
+  </body>
+</html>

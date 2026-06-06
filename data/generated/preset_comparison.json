@@ -1,0 +1,595 @@
+{
+  "title": "SignalPilot 主题策略预设对比",
+  "mode": "mock",
+  "input_item_count": 6,
+  "presets_compared": 4,
+  "results": [
+    {
+      "preset_id": "broad_watch",
+      "preset_name": "宽松观察",
+      "preset_description": "适合早期发现新趋势，保留更宽的信息入口，用关键词提升排序但不强制过滤。",
+      "recommended_use_case": "用于周初扫面、发现新方向、观察还没有明确关键词的新兴话题。",
+      "filtering": {
+        "items_before_filter": 6,
+        "items_after_filter": 6,
+        "filtered_out": 0,
+        "filtered_by_source_type": 0,
+        "filtered_by_category": 0,
+        "filtered_by_credibility": 0,
+        "filtered_by_exclude_keywords": 0,
+        "filtered_by_missing_include_keywords": 0,
+        "truncated_by_max_items": 0,
+        "include_keywords": [
+          "AI",
+          "agent",
+          "developer tools",
+          "workflow",
+          "product",
+          "pricing",
+          "startup",
+          "user"
+        ],
+        "exclude_keywords": [
+          "sponsored",
+          "coupon",
+          "giveaway",
+          "招聘",
+          "广告"
+        ],
+        "require_keyword_match": false,
+        "enabled_source_types": [
+          "rss",
+          "hacker_news",
+          "devto",
+          "web"
+        ],
+        "enabled_categories": [
+          "ai product updates",
+          "ai research",
+          "developer workflow",
+          "developer community",
+          "ai-tools",
+          "developer-tools",
+          "product",
+          "pricing",
+          "market_signal",
+          "user_need",
+          "ai ide",
+          "ai models"
+        ],
+        "min_source_credibility": 0.55,
+        "max_items_before_ai": 40,
+        "source_weighting": {
+          "rss": 1.0,
+          "hacker_news": 1.05,
+          "devto": 0.95,
+          "web": 0.9
+        },
+        "source_counts_before_filter": {
+          "rss": 4,
+          "web": 2
+        },
+        "source_counts_after_filter": {
+          "rss": 4,
+          "web": 2
+        },
+        "source_name_counts_before_filter": {
+          "OpenAI Blog": 1,
+          "GitHub Blog": 1,
+          "Cursor Changelog": 1,
+          "Google AI Blog": 1,
+          "Product Hunt": 1,
+          "SaaS Weekly": 1
+        },
+        "source_name_counts_after_filter": {
+          "OpenAI Blog": 1,
+          "SaaS Weekly": 1,
+          "GitHub Blog": 1,
+          "Google AI Blog": 1,
+          "Cursor Changelog": 1,
+          "Product Hunt": 1
+        }
+      },
+      "source_governance": {
+        "source_counts_before_filter": {
+          "rss": 4,
+          "web": 2
+        },
+        "source_counts_after_filter": {
+          "rss": 4,
+          "web": 2
+        },
+        "source_name_counts_before_filter": {
+          "OpenAI Blog": 1,
+          "GitHub Blog": 1,
+          "Cursor Changelog": 1,
+          "Google AI Blog": 1,
+          "Product Hunt": 1,
+          "SaaS Weekly": 1
+        },
+        "source_name_counts_after_filter": {
+          "OpenAI Blog": 1,
+          "SaaS Weekly": 1,
+          "GitHub Blog": 1,
+          "Google AI Blog": 1,
+          "Cursor Changelog": 1,
+          "Product Hunt": 1
+        },
+        "source_effectiveness": {
+          "rss": {
+            "fetched": 4,
+            "kept": 4,
+            "filtered": 0,
+            "retention_rate": 1.0
+          },
+          "web": {
+            "fetched": 2,
+            "kept": 2,
+            "filtered": 0,
+            "retention_rate": 1.0
+          }
+        },
+        "failed_sources": [],
+        "successful_sources": []
+      },
+      "high_priority_signal_count": 4,
+      "top_signal_titles": [
+        "GitHub Copilot expands pull request automation",
+        "OpenAI releases a coding agent workspace",
+        "AI developer tools shift pricing toward usage-based plans"
+      ],
+      "matched_keywords": [
+        "AI",
+        "agent",
+        "developer tools",
+        "pricing",
+        "product",
+        "user",
+        "workflow"
+      ],
+      "product_interpretation": "broad_watch kept 6 signals and filtered 0; useful for loose trend observation with manual review."
+    },
+    {
+      "preset_id": "ai_coding_tools",
+      "preset_name": "AI 编程工具聚焦",
+      "preset_description": "聚焦 AI coding、agent、IDE 和 developer tools，适合跟踪 AI 开发工具和竞品动态。",
+      "recommended_use_case": "用于评估 AI 编程工具市场变化、竞品动作、开发者工作流和模型能力迭代。",
+      "filtering": {
+        "items_before_filter": 6,
+        "items_after_filter": 4,
+        "filtered_out": 2,
+        "filtered_by_source_type": 0,
+        "filtered_by_category": 2,
+        "filtered_by_credibility": 0,
+        "filtered_by_exclude_keywords": 0,
+        "filtered_by_missing_include_keywords": 0,
+        "truncated_by_max_items": 0,
+        "include_keywords": [
+          "AI coding",
+          "coding agent",
+          "AI agent",
+          "agent workflow",
+          "IDE",
+          "developer tools",
+          "developer experience",
+          "workflow",
+          "Copilot",
+          "Cursor",
+          "repository",
+          "pull request",
+          "code model",
+          "multi-file",
+          "diff"
+        ],
+        "exclude_keywords": [
+          "sponsored",
+          "coupon",
+          "giveaway",
+          "招聘",
+          "广告"
+        ],
+        "require_keyword_match": true,
+        "enabled_source_types": [
+          "rss",
+          "hacker_news",
+          "devto",
+          "web"
+        ],
+        "enabled_categories": [
+          "ai product updates",
+          "ai research",
+          "developer workflow",
+          "developer community",
+          "ai-tools",
+          "developer-tools",
+          "ai ide",
+          "ai models"
+        ],
+        "min_source_credibility": 0.6,
+        "max_items_before_ai": 25,
+        "source_weighting": {
+          "rss": 1.05,
+          "hacker_news": 1.1,
+          "devto": 0.9,
+          "web": 0.9
+        },
+        "source_counts_before_filter": {
+          "rss": 4,
+          "web": 2
+        },
+        "source_counts_after_filter": {
+          "rss": 3,
+          "web": 1
+        },
+        "source_name_counts_before_filter": {
+          "OpenAI Blog": 1,
+          "GitHub Blog": 1,
+          "Cursor Changelog": 1,
+          "Google AI Blog": 1,
+          "Product Hunt": 1,
+          "SaaS Weekly": 1
+        },
+        "source_name_counts_after_filter": {
+          "GitHub Blog": 1,
+          "OpenAI Blog": 1,
+          "Google AI Blog": 1,
+          "Cursor Changelog": 1
+        }
+      },
+      "source_governance": {
+        "source_counts_before_filter": {
+          "rss": 4,
+          "web": 2
+        },
+        "source_counts_after_filter": {
+          "rss": 3,
+          "web": 1
+        },
+        "source_name_counts_before_filter": {
+          "OpenAI Blog": 1,
+          "GitHub Blog": 1,
+          "Cursor Changelog": 1,
+          "Google AI Blog": 1,
+          "Product Hunt": 1,
+          "SaaS Weekly": 1
+        },
+        "source_name_counts_after_filter": {
+          "GitHub Blog": 1,
+          "OpenAI Blog": 1,
+          "Google AI Blog": 1,
+          "Cursor Changelog": 1
+        },
+        "source_effectiveness": {
+          "rss": {
+            "fetched": 4,
+            "kept": 3,
+            "filtered": 1,
+            "retention_rate": 0.75
+          },
+          "web": {
+            "fetched": 2,
+            "kept": 1,
+            "filtered": 1,
+            "retention_rate": 0.5
+          }
+        },
+        "failed_sources": [],
+        "successful_sources": []
+      },
+      "high_priority_signal_count": 3,
+      "top_signal_titles": [
+        "GitHub Copilot expands pull request automation",
+        "OpenAI releases a coding agent workspace",
+        "Cursor improves multi-file agent editing"
+      ],
+      "matched_keywords": [
+        "AI coding",
+        "Copilot",
+        "Cursor",
+        "IDE",
+        "code model",
+        "coding agent",
+        "developer tools",
+        "diff",
+        "multi-file",
+        "pull request",
+        "repository",
+        "workflow"
+      ],
+      "product_interpretation": "ai_coding_tools kept 4 high-relevance AI coding/tooling signals; best for the formal product intelligence daily report."
+    },
+    {
+      "preset_id": "product_ops",
+      "preset_name": "产品与运营洞察",
+      "preset_description": "聚焦产品增长、用户反馈、留存、定价和产品分析，降低纯技术来源的排序权重。",
+      "recommended_use_case": "用于运营复盘、增长机会判断、用户需求归纳和产品策略讨论。",
+      "filtering": {
+        "items_before_filter": 6,
+        "items_after_filter": 2,
+        "filtered_out": 4,
+        "filtered_by_source_type": 0,
+        "filtered_by_category": 2,
+        "filtered_by_credibility": 0,
+        "filtered_by_exclude_keywords": 0,
+        "filtered_by_missing_include_keywords": 2,
+        "truncated_by_max_items": 0,
+        "include_keywords": [
+          "product analytics",
+          "growth",
+          "retention",
+          "user feedback",
+          "activation",
+          "conversion",
+          "pricing",
+          "usage",
+          "founder",
+          "non-technical",
+          "deployment",
+          "customer",
+          "support"
+        ],
+        "exclude_keywords": [
+          "sponsored",
+          "coupon",
+          "giveaway",
+          "招聘",
+          "广告"
+        ],
+        "require_keyword_match": true,
+        "enabled_source_types": [
+          "rss",
+          "hacker_news",
+          "devto",
+          "web"
+        ],
+        "enabled_categories": [
+          "ai product updates",
+          "developer workflow",
+          "developer community",
+          "product",
+          "pricing",
+          "market_signal",
+          "user_need",
+          "ai tools"
+        ],
+        "min_source_credibility": 0.6,
+        "max_items_before_ai": 20,
+        "source_weighting": {
+          "rss": 1.0,
+          "hacker_news": 0.8,
+          "devto": 0.75,
+          "web": 1.05
+        },
+        "source_counts_before_filter": {
+          "rss": 4,
+          "web": 2
+        },
+        "source_counts_after_filter": {
+          "web": 1,
+          "rss": 1
+        },
+        "source_name_counts_before_filter": {
+          "OpenAI Blog": 1,
+          "GitHub Blog": 1,
+          "Cursor Changelog": 1,
+          "Google AI Blog": 1,
+          "Product Hunt": 1,
+          "SaaS Weekly": 1
+        },
+        "source_name_counts_after_filter": {
+          "Product Hunt": 1,
+          "SaaS Weekly": 1
+        }
+      },
+      "source_governance": {
+        "source_counts_before_filter": {
+          "rss": 4,
+          "web": 2
+        },
+        "source_counts_after_filter": {
+          "web": 1,
+          "rss": 1
+        },
+        "source_name_counts_before_filter": {
+          "OpenAI Blog": 1,
+          "GitHub Blog": 1,
+          "Cursor Changelog": 1,
+          "Google AI Blog": 1,
+          "Product Hunt": 1,
+          "SaaS Weekly": 1
+        },
+        "source_name_counts_after_filter": {
+          "Product Hunt": 1,
+          "SaaS Weekly": 1
+        },
+        "source_effectiveness": {
+          "rss": {
+            "fetched": 4,
+            "kept": 1,
+            "filtered": 3,
+            "retention_rate": 0.25
+          },
+          "web": {
+            "fetched": 2,
+            "kept": 1,
+            "filtered": 1,
+            "retention_rate": 0.5
+          }
+        },
+        "failed_sources": [],
+        "successful_sources": []
+      },
+      "high_priority_signal_count": 1,
+      "top_signal_titles": [
+        "AI developer tools shift pricing toward usage-based plans",
+        "New AI coding assistant targets non-technical founders"
+      ],
+      "matched_keywords": [
+        "deployment",
+        "founder",
+        "non-technical",
+        "pricing",
+        "usage"
+      ],
+      "product_interpretation": "product_ops kept 2 product/operations oriented signals; best for growth, pricing, user feedback, and product strategy."
+    },
+    {
+      "preset_id": "community_exploration",
+      "preset_name": "社区趋势探索",
+      "preset_description": "用于观察 Hacker News / Dev.to 中与开发者工具、AI 工作流、开源生态、产品反馈相关的社区弱信号。",
+      "recommended_use_case": "当用户想发现社区讨论、早期趋势、开发者反馈，而不是只看高可信官方信号时使用；适合作为正式日报的补充视角。",
+      "filtering": {
+        "items_before_filter": 6,
+        "items_after_filter": 6,
+        "filtered_out": 0,
+        "filtered_by_source_type": 0,
+        "filtered_by_category": 0,
+        "filtered_by_credibility": 0,
+        "filtered_by_exclude_keywords": 0,
+        "filtered_by_missing_include_keywords": 0,
+        "truncated_by_max_items": 0,
+        "include_keywords": [
+          "agent",
+          "AI",
+          "coding",
+          "developer",
+          "workflow",
+          "IDE",
+          "tools",
+          "open source",
+          "productivity",
+          "automation",
+          "evaluation",
+          "local model",
+          "feedback",
+          "MCP",
+          "LLM",
+          "security"
+        ],
+        "exclude_keywords": [
+          "sponsored",
+          "coupon",
+          "giveaway",
+          "招聘",
+          "广告",
+          "sale",
+          "discount"
+        ],
+        "require_keyword_match": false,
+        "enabled_source_types": [
+          "rss",
+          "hacker_news",
+          "devto",
+          "web"
+        ],
+        "enabled_categories": [
+          "ai product updates",
+          "ai research",
+          "developer workflow",
+          "developer community",
+          "ai-tools",
+          "developer-tools",
+          "product",
+          "pricing",
+          "market_signal",
+          "user_need",
+          "ai ide",
+          "ai models",
+          "ai tools"
+        ],
+        "min_source_credibility": 0.5,
+        "max_items_before_ai": 30,
+        "source_weighting": {
+          "rss": 0.85,
+          "hacker_news": 1.15,
+          "devto": 1.1,
+          "web": 0.9
+        },
+        "source_counts_before_filter": {
+          "rss": 4,
+          "web": 2
+        },
+        "source_counts_after_filter": {
+          "web": 2,
+          "rss": 4
+        },
+        "source_name_counts_before_filter": {
+          "OpenAI Blog": 1,
+          "GitHub Blog": 1,
+          "Cursor Changelog": 1,
+          "Google AI Blog": 1,
+          "Product Hunt": 1,
+          "SaaS Weekly": 1
+        },
+        "source_name_counts_after_filter": {
+          "Cursor Changelog": 1,
+          "Product Hunt": 1,
+          "GitHub Blog": 1,
+          "OpenAI Blog": 1,
+          "Google AI Blog": 1,
+          "SaaS Weekly": 1
+        }
+      },
+      "source_governance": {
+        "source_counts_before_filter": {
+          "rss": 4,
+          "web": 2
+        },
+        "source_counts_after_filter": {
+          "web": 2,
+          "rss": 4
+        },
+        "source_name_counts_before_filter": {
+          "OpenAI Blog": 1,
+          "GitHub Blog": 1,
+          "Cursor Changelog": 1,
+          "Google AI Blog": 1,
+          "Product Hunt": 1,
+          "SaaS Weekly": 1
+        },
+        "source_name_counts_after_filter": {
+          "Cursor Changelog": 1,
+          "Product Hunt": 1,
+          "GitHub Blog": 1,
+          "OpenAI Blog": 1,
+          "Google AI Blog": 1,
+          "SaaS Weekly": 1
+        },
+        "source_effectiveness": {
+          "rss": {
+            "fetched": 4,
+            "kept": 4,
+            "filtered": 0,
+            "retention_rate": 1.0
+          },
+          "web": {
+            "fetched": 2,
+            "kept": 2,
+            "filtered": 0,
+            "retention_rate": 1.0
+          }
+        },
+        "failed_sources": [],
+        "successful_sources": []
+      },
+      "high_priority_signal_count": 4,
+      "top_signal_titles": [
+        "GitHub Copilot expands pull request automation",
+        "OpenAI releases a coding agent workspace",
+        "AI developer tools shift pricing toward usage-based plans"
+      ],
+      "matched_keywords": [
+        "AI",
+        "IDE",
+        "agent",
+        "automation",
+        "coding",
+        "developer",
+        "tools",
+        "workflow"
+      ],
+      "product_interpretation": "community_exploration kept 6 community exploration signals; useful for HN/Dev.to weak signals, developer feedback, and early discussion. It should supplement, not replace, ai_coding_tools."
+    }
+  ],
+  "summary": "broad_watch kept the most items and is better for broad observation; product_ops kept the fewest items and is better for focused monitoring. Preset differences come from keyword matching, enabled categories, credibility thresholds, and source weighting. ai_coding_tools remains the formal high-relevance daily-report preset; community_exploration is a supplemental community weak-signal view, not a default replacement."
+}

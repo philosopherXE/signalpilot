@@ -1,0 +1,335 @@
+{
+  "project": {
+    "name": "SignalPilot",
+    "description": "A local-first product intelligence monitor for product managers, operators, and industry researchers.",
+    "monitoring_topic": "AI coding tools",
+    "target_users": [
+      "product_manager",
+      "operations",
+      "industry_researcher"
+    ]
+  },
+  "runtime": {
+    "mode": "mock",
+    "available_modes": [
+      "mock",
+      "rss",
+      "live"
+    ],
+    "timezone": "Asia/Shanghai",
+    "fetch_limit_per_source": 10,
+    "language": "zh-CN"
+  },
+  "filtering": {
+    "include_keywords": [
+      "AI coding",
+      "developer tools",
+      "agent",
+      "IDE",
+      "product analytics"
+    ],
+    "exclude_keywords": [
+      "sponsored",
+      "coupon",
+      "giveaway",
+      "招聘",
+      "广告"
+    ],
+    "require_keyword_match": false,
+    "enabled_source_types": [
+      "rss",
+      "hacker_news",
+      "devto",
+      "web"
+    ],
+    "enabled_categories": [
+      "AI product updates",
+      "AI research",
+      "developer workflow",
+      "developer community",
+      "ai-tools",
+      "developer-tools",
+      "product",
+      "pricing",
+      "market_signal",
+      "user_need",
+      "AI IDE",
+      "AI models"
+    ],
+    "min_source_credibility": 0.6,
+    "time_window_hours": 24,
+    "max_items_before_ai": 30,
+    "source_weighting": {
+      "rss": 1.0,
+      "hacker_news": 1.1,
+      "devto": 0.9,
+      "web": 0.85
+    }
+  },
+  "ai": {
+    "mode": "mock",
+    "provider": "wanfeng",
+    "model": "gpt-5.4-mini",
+    "api_key_env": "WANFENG_API_KEY",
+    "endpoint_url": "https://api.wanfeng.me/v1/responses",
+    "api_style": "responses",
+    "timeout_seconds": 30,
+    "request_timeout_seconds": 45,
+    "analysis_concurrency": 2,
+    "throttle_sec": 0.5,
+    "max_retries": 1,
+    "retry_backoff_seconds": 2.0,
+    "fail_fast_on_api_error": false,
+    "debug_max_api_items": null,
+    "fallback_to_mock": true,
+    "mock_model": "mock-signalpilot-v1",
+    "score_dimensions": [
+      "relevance",
+      "importance",
+      "novelty",
+      "actionability"
+    ],
+    "categories": [
+      "product_update",
+      "market_signal",
+      "competitor_move",
+      "policy_or_regulation",
+      "funding_or_business",
+      "technology_trend",
+      "user_need",
+      "other"
+    ],
+    "provider_examples": {
+      "wanfeng_responses": {
+        "mode": "api",
+        "provider": "wanfeng",
+        "model": "gpt-5.5",
+        "api_key_env": "WANFENG_API_KEY",
+        "endpoint_url": "https://api.wanfeng.me/v1/responses",
+        "api_style": "responses",
+        "timeout_seconds": 30,
+        "request_timeout_seconds": 45,
+        "analysis_concurrency": 2,
+        "throttle_sec": 0.5,
+        "max_retries": 1,
+        "retry_backoff_seconds": 2.0,
+        "fallback_to_mock": true
+      },
+      "wanfeng_chat_completions": {
+        "mode": "api",
+        "provider": "wanfeng",
+        "model": "gpt-5.5",
+        "api_key_env": "WANFENG_API_KEY",
+        "endpoint_url": "https://api.wanfeng.me/v1/chat/completions",
+        "api_style": "chat_completions",
+        "timeout_seconds": 30,
+        "fallback_to_mock": true
+      },
+      "openai_responses": {
+        "mode": "api",
+        "provider": "openai",
+        "model": "gpt-5.5",
+        "api_key_env": "OPENAI_API_KEY",
+        "endpoint_url": "https://api.openai.com/v1/responses",
+        "api_style": "responses",
+        "timeout_seconds": 30,
+        "fallback_to_mock": true
+      },
+      "openai_chat_completions": {
+        "mode": "api",
+        "provider": "openai",
+        "model": "gpt-5.5",
+        "api_key_env": "OPENAI_API_KEY",
+        "endpoint_url": "https://api.openai.com/v1/chat/completions",
+        "api_style": "chat_completions",
+        "timeout_seconds": 30,
+        "fallback_to_mock": true
+      },
+      "gemini": {
+        "provider": "gemini",
+        "model": "gemini-3.5-flash",
+        "api_key_env": "GEMINI_API_KEY",
+        "endpoint_url": "https://generativelanguage.googleapis.com/v1beta/models/{model}:generateContent",
+        "api_style": "gemini_generate_content"
+      },
+      "deepseek": {
+        "provider": "deepseek",
+        "model": "deepseek-v4-flash",
+        "api_key_env": "DEEPSEEK_API_KEY",
+        "endpoint_url": "https://api.deepseek.com/chat/completions",
+        "api_style": "chat_completions"
+      }
+    }
+  },
+  "report": {
+    "frequency": "manual",
+    "output_format": "markdown",
+    "output_dir": "data/reports",
+    "top_signal_count": 5,
+    "trend_count": 3
+  },
+  "sources": {
+    "rss_sources": [
+      {
+        "id": "src_openai_news",
+        "name": "OpenAI Blog",
+        "url": "https://openai.com/news/rss.xml",
+        "category": "AI product updates",
+        "topics": [
+          "AI tools",
+          "AI product updates"
+        ],
+        "trust_level": "high",
+        "credibility": 0.95,
+        "enabled": true,
+        "limit": 10
+      },
+      {
+        "id": "src_google_ai_blog",
+        "name": "Google AI Blog",
+        "url": "https://blog.google/technology/ai/rss/",
+        "category": "AI research",
+        "topics": [
+          "AI tools",
+          "AI research",
+          "AI product updates"
+        ],
+        "trust_level": "high",
+        "credibility": 0.9,
+        "enabled": true,
+        "limit": 10
+      },
+      {
+        "id": "src_github_blog_ai",
+        "name": "GitHub Blog AI",
+        "url": "https://github.blog/ai-and-ml/feed/",
+        "category": "developer workflow",
+        "topics": [
+          "AI coding tools",
+          "developer workflow"
+        ],
+        "trust_level": "high",
+        "credibility": 0.92,
+        "enabled": true,
+        "limit": 10
+      },
+      {
+        "id": "src_simon_willison",
+        "name": "Simon Willison",
+        "url": "https://simonwillison.net/atom/everything/",
+        "category": "developer workflow",
+        "topics": [
+          "AI tools",
+          "developer tools",
+          "LLM",
+          "open source"
+        ],
+        "trust_level": "medium",
+        "credibility": 0.82,
+        "enabled": true,
+        "limit": 8
+      },
+      {
+        "id": "src_latent_space",
+        "name": "Latent Space",
+        "url": "https://www.latent.space/feed",
+        "category": "AI research",
+        "topics": [
+          "AI tools",
+          "AI research",
+          "LLM",
+          "developer workflow"
+        ],
+        "trust_level": "medium",
+        "credibility": 0.8,
+        "enabled": true,
+        "limit": 8
+      },
+      {
+        "id": "src_anthropic_research",
+        "name": "Anthropic Research",
+        "url": "https://www.anthropic.com/research/rss",
+        "category": "AI research",
+        "topics": [
+          "AI research",
+          "AI safety",
+          "LLM"
+        ],
+        "trust_level": "high",
+        "credibility": 0.93,
+        "enabled": false,
+        "limit": 8
+      },
+      {
+        "id": "src_deeplearning_ai_batch",
+        "name": "The Batch",
+        "url": "https://www.deeplearning.ai/the-batch/feed/",
+        "category": "AI research",
+        "topics": [
+          "AI research",
+          "AI product updates",
+          "market_signal"
+        ],
+        "trust_level": "medium",
+        "credibility": 0.82,
+        "enabled": false,
+        "limit": 8
+      },
+      {
+        "id": "src_interconnects",
+        "name": "Interconnects",
+        "url": "https://www.interconnects.ai/feed",
+        "category": "AI research",
+        "topics": [
+          "AI research",
+          "LLM",
+          "open source"
+        ],
+        "trust_level": "medium",
+        "credibility": 0.78,
+        "enabled": true,
+        "limit": 8
+      },
+      {
+        "id": "src_pragmatic_engineer",
+        "name": "The Pragmatic Engineer",
+        "url": "https://newsletter.pragmaticengineer.com/feed",
+        "category": "developer workflow",
+        "topics": [
+          "developer tools",
+          "product",
+          "engineering management"
+        ],
+        "trust_level": "medium",
+        "credibility": 0.8,
+        "enabled": true,
+        "limit": 8
+      }
+    ],
+    "hacker_news": {
+      "enabled": true,
+      "story_type": "top",
+      "limit": 10,
+      "min_score": 20,
+      "category": "developer community",
+      "topics": [
+        "AI coding tools",
+        "developer workflow",
+        "startup signals"
+      ],
+      "trust_level": "medium",
+      "credibility": 0.78
+    },
+    "devto": {
+      "enabled": true,
+      "tags": [
+        "ai",
+        "webdev"
+      ],
+      "limit": 10,
+      "category": "developer community",
+      "trust_level": "medium",
+      "credibility": 0.74
+    }
+  }
+}

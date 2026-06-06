@@ -1,0 +1,5 @@
+pytest>=8.0.0
+
+# SignalPilot runtime still uses only the Python standard library for now.
+# pytest is used for lightweight local quality verification.
+# Future RSS support may add feedparser, requests, and beautifulsoup4.

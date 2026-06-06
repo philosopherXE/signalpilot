@@ -1,0 +1,163 @@
+{
+  "total_runs": 3,
+  "success_count": 3,
+  "failure_count": 0,
+  "acceptance_batch_success": true,
+  "stable_source_concentration": true,
+  "concentration_run_count": 3,
+  "dominant_sources": [
+    "GitHub Blog AI",
+    "GitHub Blog AI",
+    "GitHub Blog AI"
+  ],
+  "top_source_concentrations": [
+    1.0,
+    1.0,
+    1.0
+  ],
+  "hn_processed_no_top_run_count": 3,
+  "devto_zero_processed_run_count": 3,
+  "hn_entered_top_any_run": false,
+  "devto_had_processed_any_run": false,
+  "should_adjust_source_weighting": false,
+  "recommendation": "Continue source-stratified manual evaluation before changing source_weighting. If HN/Dev.to samples prove strong across multiple accepted runs, consider a small source diversity weight.",
+  "warnings": [
+    "Top signals show stable source concentration across at least two runs.",
+    "Hacker News had processed signals in multiple runs but did not enter top signals.",
+    "Dev.to had zero processed signals in every run; the preset may filter Dev.to strongly or current Dev.to quality is low."
+  ],
+  "runs": [
+    {
+      "run_id": "20260605_132915_757679",
+      "report_id": "report_20260605_132915_live",
+      "generated_at": "2026-06-05T13:29:15.757679+00:00",
+      "acceptance_success": true,
+      "acceptance_failures": [],
+      "actual_mode": "live",
+      "actual_ai_mode": "api",
+      "input_items": 50,
+      "processed_signals": 25,
+      "source_counts": {
+        "rss": 30,
+        "hacker_news": 10,
+        "devto": 10
+      },
+      "processed_source_type_distribution": {
+        "rss": 15,
+        "hacker_news": 10
+      },
+      "processed_source_name_distribution": {
+        "GitHub Blog AI": 10,
+        "Hacker News": 10,
+        "OpenAI Blog": 4,
+        "Google AI Blog": 1
+      },
+      "top_source_type_counts": {
+        "rss": 5
+      },
+      "top_source_name_counts": {
+        "GitHub Blog AI": 5
+      },
+      "dominant_source_name": "GitHub Blog AI",
+      "dominant_source_type": "rss",
+      "top_source_concentration": 1.0,
+      "api_success_rate": 1.0,
+      "api_total_elapsed_seconds": 160.049,
+      "warnings_count": 0,
+      "hn_processed_count": 10,
+      "hn_top_count": 0,
+      "devto_processed_count": 0,
+      "devto_top_count": 0,
+      "run_type": "full_acceptance_run",
+      "debug_partial_run": false
+    },
+    {
+      "run_id": "20260605_133218_229872",
+      "report_id": "report_20260605_133218_live",
+      "generated_at": "2026-06-05T13:32:18.229872+00:00",
+      "acceptance_success": true,
+      "acceptance_failures": [],
+      "actual_mode": "live",
+      "actual_ai_mode": "api",
+      "input_items": 50,
+      "processed_signals": 25,
+      "source_counts": {
+        "rss": 30,
+        "hacker_news": 10,
+        "devto": 10
+      },
+      "processed_source_type_distribution": {
+        "rss": 15,
+        "hacker_news": 10
+      },
+      "processed_source_name_distribution": {
+        "GitHub Blog AI": 10,
+        "Hacker News": 10,
+        "OpenAI Blog": 4,
+        "Google AI Blog": 1
+      },
+      "top_source_type_counts": {
+        "rss": 5
+      },
+      "top_source_name_counts": {
+        "GitHub Blog AI": 5
+      },
+      "dominant_source_name": "GitHub Blog AI",
+      "dominant_source_type": "rss",
+      "top_source_concentration": 1.0,
+      "api_success_rate": 1.0,
+      "api_total_elapsed_seconds": 164.638,
+      "warnings_count": 0,
+      "hn_processed_count": 10,
+      "hn_top_count": 0,
+      "devto_processed_count": 0,
+      "devto_top_count": 0,
+      "run_type": "full_acceptance_run",
+      "debug_partial_run": false
+    },
+    {
+      "run_id": "20260605_133519_363081",
+      "report_id": "report_20260605_133519_live",
+      "generated_at": "2026-06-05T13:35:19.363081+00:00",
+      "acceptance_success": true,
+      "acceptance_failures": [],
+      "actual_mode": "live",
+      "actual_ai_mode": "api",
+      "input_items": 50,
+      "processed_signals": 25,
+      "source_counts": {
+        "rss": 30,
+        "hacker_news": 10,
+        "devto": 10
+      },
+      "processed_source_type_distribution": {
+        "rss": 15,
+        "hacker_news": 10
+      },
+      "processed_source_name_distribution": {
+        "GitHub Blog AI": 10,
+        "Hacker News": 10,
+        "OpenAI Blog": 4,
+        "Google AI Blog": 1
+      },
+      "top_source_type_counts": {
+        "rss": 5
+      },
+      "top_source_name_counts": {
+        "GitHub Blog AI": 5
+      },
+      "dominant_source_name": "GitHub Blog AI",
+      "dominant_source_type": "rss",
+      "top_source_concentration": 1.0,
+      "api_success_rate": 1.0,
+      "api_total_elapsed_seconds": 164.81,
+      "warnings_count": 1,
+      "hn_processed_count": 10,
+      "hn_top_count": 0,
+      "devto_processed_count": 0,
+      "devto_top_count": 0,
+      "run_type": "full_acceptance_run",
+      "debug_partial_run": false
+    }
+  ]
+}

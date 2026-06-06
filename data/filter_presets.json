@@ -1,0 +1,233 @@
+[
+  {
+    "id": "broad_watch",
+    "name": "宽松观察",
+    "description": "适合早期发现新趋势，保留更宽的信息入口，用关键词提升排序但不强制过滤。",
+    "recommended_use_case": "用于周初扫面、发现新方向、观察还没有明确关键词的新兴话题。",
+    "filtering": {
+      "include_keywords": [
+        "AI",
+        "agent",
+        "developer tools",
+        "workflow",
+        "product",
+        "pricing",
+        "startup",
+        "user"
+      ],
+      "exclude_keywords": [
+        "sponsored",
+        "coupon",
+        "giveaway",
+        "招聘",
+        "广告"
+      ],
+      "require_keyword_match": false,
+      "enabled_source_types": [
+        "rss",
+        "hacker_news",
+        "devto",
+        "web"
+      ],
+      "enabled_categories": [
+        "AI product updates",
+        "AI research",
+        "developer workflow",
+        "developer community",
+        "ai-tools",
+        "developer-tools",
+        "product",
+        "pricing",
+        "market_signal",
+        "user_need",
+        "AI IDE",
+        "AI models"
+      ],
+      "min_source_credibility": 0.55,
+      "max_items_before_ai": 40,
+      "source_weighting": {
+        "rss": 1.0,
+        "hacker_news": 1.05,
+        "devto": 0.95,
+        "web": 0.9
+      }
+    }
+  },
+  {
+    "id": "ai_coding_tools",
+    "name": "AI 编程工具聚焦",
+    "description": "聚焦 AI coding、agent、IDE 和 developer tools，适合跟踪 AI 开发工具和竞品动态。",
+    "recommended_use_case": "用于评估 AI 编程工具市场变化、竞品动作、开发者工作流和模型能力迭代。",
+    "filtering": {
+      "include_keywords": [
+        "AI coding",
+        "coding agent",
+        "AI agent",
+        "agent workflow",
+        "IDE",
+        "developer tools",
+        "developer experience",
+        "workflow",
+        "Copilot",
+        "Cursor",
+        "repository",
+        "pull request",
+        "code model",
+        "multi-file",
+        "diff"
+      ],
+      "exclude_keywords": [
+        "sponsored",
+        "coupon",
+        "giveaway",
+        "招聘",
+        "广告"
+      ],
+      "require_keyword_match": true,
+      "enabled_source_types": [
+        "rss",
+        "hacker_news",
+        "devto",
+        "web"
+      ],
+      "enabled_categories": [
+        "AI product updates",
+        "AI research",
+        "developer workflow",
+        "developer community",
+        "ai-tools",
+        "developer-tools",
+        "AI IDE",
+        "AI models"
+      ],
+      "min_source_credibility": 0.6,
+      "max_items_before_ai": 25,
+      "source_weighting": {
+        "rss": 1.05,
+        "hacker_news": 1.1,
+        "devto": 0.9,
+        "web": 0.9
+      }
+    }
+  },
+  {
+    "id": "product_ops",
+    "name": "产品与运营洞察",
+    "description": "聚焦产品增长、用户反馈、留存、定价和产品分析，降低纯技术来源的排序权重。",
+    "recommended_use_case": "用于运营复盘、增长机会判断、用户需求归纳和产品策略讨论。",
+    "filtering": {
+      "include_keywords": [
+        "product analytics",
+        "growth",
+        "retention",
+        "user feedback",
+        "activation",
+        "conversion",
+        "pricing",
+        "usage",
+        "founder",
+        "non-technical",
+        "deployment",
+        "customer",
+        "support"
+      ],
+      "exclude_keywords": [
+        "sponsored",
+        "coupon",
+        "giveaway",
+        "招聘",
+        "广告"
+      ],
+      "require_keyword_match": true,
+      "enabled_source_types": [
+        "rss",
+        "hacker_news",
+        "devto",
+        "web"
+      ],
+      "enabled_categories": [
+        "AI product updates",
+        "developer workflow",
+        "developer community",
+        "product",
+        "pricing",
+        "market_signal",
+        "user_need",
+        "AI tools"
+      ],
+      "min_source_credibility": 0.6,
+      "max_items_before_ai": 20,
+      "source_weighting": {
+        "rss": 1.0,
+        "hacker_news": 0.8,
+        "devto": 0.75,
+        "web": 1.05
+      }
+    }
+  },
+  {
+    "id": "community_exploration",
+    "name": "社区趋势探索",
+    "description": "用于观察 Hacker News / Dev.to 中与开发者工具、AI 工作流、开源生态、产品反馈相关的社区弱信号。",
+    "recommended_use_case": "当用户想发现社区讨论、早期趋势、开发者反馈，而不是只看高可信官方信号时使用；适合作为正式日报的补充视角。",
+    "filtering": {
+      "include_keywords": [
+        "agent",
+        "AI",
+        "coding",
+        "developer",
+        "workflow",
+        "IDE",
+        "tools",
+        "open source",
+        "productivity",
+        "automation",
+        "evaluation",
+        "local model",
+        "feedback",
+        "MCP",
+        "LLM",
+        "security"
+      ],
+      "exclude_keywords": [
+        "sponsored",
+        "coupon",
+        "giveaway",
+        "招聘",
+        "广告",
+        "sale",
+        "discount"
+      ],
+      "require_keyword_match": false,
+      "enabled_source_types": [
+        "rss",
+        "hacker_news",
+        "devto",
+        "web"
+      ],
+      "enabled_categories": [
+        "AI product updates",
+        "AI research",
+        "developer workflow",
+        "developer community",
+        "ai-tools",
+        "developer-tools",
+        "product",
+        "pricing",
+        "market_signal",
+        "user_need",
+        "AI IDE",
+        "AI models",
+        "AI tools"
+      ],
+      "min_source_credibility": 0.5,
+      "max_items_before_ai": 30,
+      "source_weighting": {
+        "rss": 0.85,
+        "hacker_news": 1.15,
+        "devto": 1.1,
+        "web": 0.9
+      }
+    }
+  }
+]
