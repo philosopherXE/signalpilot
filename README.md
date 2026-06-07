@@ -25,6 +25,30 @@ SignalPilot 是一个本地优先的 AI 产品情报日报原型。它从 RSS、
 - 报告输出：Markdown 报告、JSON 数据、Web dashboard、历史归档。
 - 质量治理：回归检查、人工评估、来源多样性诊断、社区弱信号复核。
 
+## 界面预览
+
+Dashboard 总览展示当前主题、运行 ID、归档状态和核心运行指标。
+
+![SignalPilot dashboard 总览](docs/assets/SignalPilot1.png)
+
+日报区展示 24 小时时间窗口、重点信号、趋势雷达和可跟进行动。
+
+![SignalPilot 日报与重点信号](docs/assets/SignalPilot3.png)
+
+筛选与来源治理区用于查看 preset 过滤结果、来源保留率和过滤原因。
+
+![SignalPilot 筛选策略与来源治理](docs/assets/SignalPilot2.png)
+
+质量评估区展示人工评估摘要、来源分层质量和来源多样性诊断。
+
+![SignalPilot 质量评估与来源诊断](docs/assets/SignalPilot5.png)
+
+历史趋势与 preset 对比用于复盘多轮运行稳定性，并比较正式日报和探索策略的差异。
+
+![SignalPilot 历史趋势与 preset 对比](docs/assets/SignalPilot4.png)
+
+[查看完整 dashboard 长截图](docs/assets/SignalPilot0.png)
+
 ## 工作流
 
 1. 抓取公开信息源。
